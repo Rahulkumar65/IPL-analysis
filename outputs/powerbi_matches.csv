@@ -1,0 +1,951 @@
+id,season,city,date,team1,team2,toss_winner,toss_decision,winner,win_by_runs,win_by_wickets,player_of_match,venue,year,toss_match_winner
+1,2008,Kolkata,2008-04-24,Punjab Kings,Chennai Super Kings,Punjab Kings,bat,Punjab Kings,23,2,DJ Bravo,Eden Gardens,2008,True
+2,2008,Delhi,2008-04-12,Punjab Kings,Kolkata Knight Riders,Kolkata Knight Riders,field,Kolkata Knight Riders,48,9,YS Chahal,Arun Jaitley Stadium,2008,True
+3,2008,Delhi,2008-04-19,Mumbai Indians,Chennai Super Kings,Chennai Super Kings,bat,Mumbai Indians,6,4,V Kohli,Arun Jaitley Stadium,2008,False
+4,2008,Delhi,2008-04-02,Delhi Capitals,Kolkata Knight Riders,Kolkata Knight Riders,bat,Kolkata Knight Riders,59,6,AB de Villiers,Arun Jaitley Stadium,2008,True
+5,2008,Hyderabad,2008-04-22,Punjab Kings,Sunrisers Hyderabad,Sunrisers Hyderabad,field,Sunrisers Hyderabad,3,5,SK Raina,Rajiv Gandhi Stadium,2008,True
+6,2008,Chandigarh,2008-04-15,Mumbai Indians,Kolkata Knight Riders,Kolkata Knight Riders,field,Mumbai Indians,71,6,AB de Villiers,PCA Stadium,2008,False
+7,2008,Bangalore,2008-04-28,Royal Challengers Bangalore,Punjab Kings,Punjab Kings,field,Royal Challengers Bangalore,40,0,V Kohli,M Chinnaswamy Stadium,2008,False
+8,2008,Kolkata,2008-04-03,Chennai Super Kings,Sunrisers Hyderabad,Chennai Super Kings,bat,Sunrisers Hyderabad,32,4,MS Dhoni,Eden Gardens,2008,False
+9,2008,Chandigarh,2008-04-23,Delhi Capitals,Punjab Kings,Punjab Kings,field,Delhi Capitals,22,7,SK Raina,PCA Stadium,2008,False
+10,2008,Kolkata,2008-04-01,Chennai Super Kings,Rajasthan Royals,Chennai Super Kings,bat,Rajasthan Royals,4,9,SL Malinga,Eden Gardens,2008,False
+11,2008,Kolkata,2008-04-07,Delhi Capitals,Chennai Super Kings,Chennai Super Kings,field,Delhi Capitals,51,3,DJ Bravo,Eden Gardens,2008,False
+12,2008,Hyderabad,2008-04-28,Sunrisers Hyderabad,Chennai Super Kings,Sunrisers Hyderabad,bat,Sunrisers Hyderabad,65,9,SK Raina,Rajiv Gandhi Stadium,2008,True
+13,2008,Jaipur,2008-04-28,Rajasthan Royals,Kolkata Knight Riders,Rajasthan Royals,field,Kolkata Knight Riders,61,0,V Kohli,Sawai Mansingh Stadium,2008,False
+14,2008,Chandigarh,2008-04-27,Chennai Super Kings,Rajasthan Royals,Chennai Super Kings,bat,Rajasthan Royals,8,4,V Kohli,PCA Stadium,2008,False
+15,2008,Chennai,2008-04-20,Delhi Capitals,Sunrisers Hyderabad,Delhi Capitals,field,Delhi Capitals,11,6,MS Dhoni,MA Chidambaram Stadium,2008,True
+16,2008,Bangalore,2008-04-22,Chennai Super Kings,Punjab Kings,Chennai Super Kings,field,Punjab Kings,0,2,DJ Bravo,M Chinnaswamy Stadium,2008,False
+17,2008,Kolkata,2008-04-24,Mumbai Indians,Kolkata Knight Riders,Mumbai Indians,field,Mumbai Indians,16,5,YS Chahal,Eden Gardens,2008,True
+18,2008,Chandigarh,2008-04-29,Sunrisers Hyderabad,Rajasthan Royals,Rajasthan Royals,bat,Rajasthan Royals,2,3,AB de Villiers,PCA Stadium,2008,True
+19,2008,Bangalore,2008-04-09,Delhi Capitals,Mumbai Indians,Mumbai Indians,field,Delhi Capitals,32,7,YS Chahal,M Chinnaswamy Stadium,2008,False
+20,2008,Hyderabad,2008-04-10,Punjab Kings,Delhi Capitals,Delhi Capitals,bat,Punjab Kings,6,9,YS Chahal,Rajiv Gandhi Stadium,2008,False
+21,2008,Delhi,2008-04-27,Kolkata Knight Riders,Sunrisers Hyderabad,Sunrisers Hyderabad,field,Kolkata Knight Riders,8,8,RG Sharma,Arun Jaitley Stadium,2008,False
+22,2008,Chandigarh,2008-04-20,Chennai Super Kings,Delhi Capitals,Delhi Capitals,field,Delhi Capitals,24,1,YS Chahal,PCA Stadium,2008,True
+23,2008,Mumbai,2008-04-14,Punjab Kings,Delhi Capitals,Delhi Capitals,bat,Delhi Capitals,20,3,YS Chahal,Wankhede Stadium,2008,True
+24,2008,Hyderabad,2008-04-23,Sunrisers Hyderabad,Chennai Super Kings,Chennai Super Kings,bat,Sunrisers Hyderabad,21,5,DJ Bravo,Rajiv Gandhi Stadium,2008,False
+25,2008,Jaipur,2008-04-01,Royal Challengers Bangalore,Mumbai Indians,Mumbai Indians,bat,Mumbai Indians,68,2,AB de Villiers,Sawai Mansingh Stadium,2008,True
+26,2008,Kolkata,2008-04-28,Punjab Kings,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,Sunrisers Hyderabad,36,7,SK Raina,Eden Gardens,2008,True
+27,2008,Chandigarh,2008-04-23,Rajasthan Royals,Chennai Super Kings,Rajasthan Royals,bat,Rajasthan Royals,32,2,YS Chahal,PCA Stadium,2008,True
+28,2008,Hyderabad,2008-04-23,Rajasthan Royals,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Rajasthan Royals,65,9,MS Dhoni,Rajiv Gandhi Stadium,2008,False
+29,2008,Jaipur,2008-04-26,Delhi Capitals,Royal Challengers Bangalore,Delhi Capitals,bat,Royal Challengers Bangalore,49,8,YS Chahal,Sawai Mansingh Stadium,2008,False
+30,2008,Hyderabad,2008-04-16,Kolkata Knight Riders,Sunrisers Hyderabad,Kolkata Knight Riders,field,Sunrisers Hyderabad,13,2,SL Malinga,Rajiv Gandhi Stadium,2008,False
+31,2008,Chennai,2008-04-29,Delhi Capitals,Mumbai Indians,Mumbai Indians,bat,Delhi Capitals,21,9,MS Dhoni,MA Chidambaram Stadium,2008,False
+32,2008,Mumbai,2008-04-08,Rajasthan Royals,Punjab Kings,Rajasthan Royals,field,Rajasthan Royals,52,4,SL Malinga,Wankhede Stadium,2008,True
+33,2008,Chandigarh,2008-04-13,Rajasthan Royals,Mumbai Indians,Rajasthan Royals,field,Mumbai Indians,29,2,V Kohli,PCA Stadium,2008,False
+34,2008,Hyderabad,2008-04-23,Mumbai Indians,Delhi Capitals,Mumbai Indians,field,Mumbai Indians,8,4,V Kohli,Rajiv Gandhi Stadium,2008,True
+35,2008,Delhi,2008-04-21,Sunrisers Hyderabad,Kolkata Knight Riders,Kolkata Knight Riders,bat,Kolkata Knight Riders,0,6,YS Chahal,Arun Jaitley Stadium,2008,True
+36,2008,Delhi,2008-04-22,Mumbai Indians,Chennai Super Kings,Chennai Super Kings,field,Mumbai Indians,56,4,SL Malinga,Arun Jaitley Stadium,2008,False
+37,2008,Bangalore,2008-04-01,Delhi Capitals,Kolkata Knight Riders,Kolkata Knight Riders,bat,Delhi Capitals,22,9,MS Dhoni,M Chinnaswamy Stadium,2008,False
+38,2008,Chandigarh,2008-04-01,Mumbai Indians,Rajasthan Royals,Rajasthan Royals,bat,Rajasthan Royals,68,3,YS Chahal,PCA Stadium,2008,True
+39,2008,Kolkata,2008-04-28,Delhi Capitals,Sunrisers Hyderabad,Sunrisers Hyderabad,field,Sunrisers Hyderabad,32,0,SK Raina,Eden Gardens,2008,True
+40,2008,Bangalore,2008-04-29,Chennai Super Kings,Sunrisers Hyderabad,Sunrisers Hyderabad,field,Chennai Super Kings,12,1,SK Raina,M Chinnaswamy Stadium,2008,False
+41,2008,Chennai,2008-04-19,Sunrisers Hyderabad,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Royal Challengers Bangalore,6,3,MS Dhoni,MA Chidambaram Stadium,2008,True
+42,2008,Chennai,2008-04-05,Rajasthan Royals,Sunrisers Hyderabad,Rajasthan Royals,bat,Sunrisers Hyderabad,72,7,YS Chahal,MA Chidambaram Stadium,2008,False
+43,2008,Hyderabad,2008-04-05,Delhi Capitals,Sunrisers Hyderabad,Sunrisers Hyderabad,field,Delhi Capitals,11,0,SL Malinga,Rajiv Gandhi Stadium,2008,False
+44,2008,Chandigarh,2008-04-25,Punjab Kings,Royal Challengers Bangalore,Punjab Kings,field,Royal Challengers Bangalore,12,2,V Kohli,PCA Stadium,2008,False
+45,2008,Chandigarh,2008-04-20,Chennai Super Kings,Rajasthan Royals,Rajasthan Royals,field,Chennai Super Kings,15,4,SK Raina,PCA Stadium,2008,False
+46,2008,Mumbai,2008-04-07,Delhi Capitals,Chennai Super Kings,Delhi Capitals,bat,Chennai Super Kings,52,9,MS Dhoni,Wankhede Stadium,2008,False
+47,2008,Jaipur,2008-04-12,Punjab Kings,Mumbai Indians,Punjab Kings,bat,Mumbai Indians,8,9,MS Dhoni,Sawai Mansingh Stadium,2008,False
+48,2008,Chennai,2008-04-05,Kolkata Knight Riders,Rajasthan Royals,Rajasthan Royals,bat,Rajasthan Royals,28,4,DJ Bravo,MA Chidambaram Stadium,2008,True
+49,2008,Bangalore,2008-04-06,Chennai Super Kings,Rajasthan Royals,Chennai Super Kings,bat,Rajasthan Royals,30,2,SK Raina,M Chinnaswamy Stadium,2008,False
+50,2008,Delhi,2008-04-18,Punjab Kings,Mumbai Indians,Mumbai Indians,bat,Punjab Kings,57,3,AB de Villiers,Arun Jaitley Stadium,2008,False
+51,2008,Bangalore,2008-04-17,Royal Challengers Bangalore,Chennai Super Kings,Chennai Super Kings,bat,Royal Challengers Bangalore,24,7,V Kohli,M Chinnaswamy Stadium,2008,False
+52,2008,Delhi,2008-04-16,Kolkata Knight Riders,Rajasthan Royals,Kolkata Knight Riders,bat,Kolkata Knight Riders,74,4,AB de Villiers,Arun Jaitley Stadium,2008,True
+53,2008,Jaipur,2008-04-01,Sunrisers Hyderabad,Delhi Capitals,Sunrisers Hyderabad,field,Sunrisers Hyderabad,53,5,RG Sharma,Sawai Mansingh Stadium,2008,True
+54,2008,Bangalore,2008-04-24,Sunrisers Hyderabad,Delhi Capitals,Delhi Capitals,field,Delhi Capitals,27,4,YS Chahal,M Chinnaswamy Stadium,2008,True
+55,2008,Delhi,2008-04-09,Mumbai Indians,Kolkata Knight Riders,Kolkata Knight Riders,field,Kolkata Knight Riders,63,5,SL Malinga,Arun Jaitley Stadium,2008,True
+56,2008,Hyderabad,2008-04-03,Kolkata Knight Riders,Chennai Super Kings,Chennai Super Kings,bat,Kolkata Knight Riders,5,1,RG Sharma,Rajiv Gandhi Stadium,2008,False
+57,2008,Jaipur,2008-04-24,Sunrisers Hyderabad,Kolkata Knight Riders,Sunrisers Hyderabad,bat,Sunrisers Hyderabad,32,5,V Kohli,Sawai Mansingh Stadium,2008,True
+58,2008,Kolkata,2008-04-17,Delhi Capitals,Royal Challengers Bangalore,Delhi Capitals,field,Delhi Capitals,76,0,MS Dhoni,Eden Gardens,2008,True
+59,2008,Jaipur,2008-04-05,Sunrisers Hyderabad,Chennai Super Kings,Chennai Super Kings,bat,Sunrisers Hyderabad,2,4,SL Malinga,Sawai Mansingh Stadium,2008,False
+60,2008,Hyderabad,2008-04-01,Royal Challengers Bangalore,Mumbai Indians,Royal Challengers Bangalore,field,Royal Challengers Bangalore,50,3,DJ Bravo,Rajiv Gandhi Stadium,2008,True
+61,2008,Hyderabad,2008-04-03,Rajasthan Royals,Sunrisers Hyderabad,Sunrisers Hyderabad,field,Sunrisers Hyderabad,49,0,DJ Bravo,Rajiv Gandhi Stadium,2008,True
+62,2008,Jaipur,2008-04-05,Rajasthan Royals,Chennai Super Kings,Rajasthan Royals,bat,Rajasthan Royals,13,1,RG Sharma,Sawai Mansingh Stadium,2008,True
+63,2009,Jaipur,2009-04-02,Mumbai Indians,Kolkata Knight Riders,Mumbai Indians,bat,Mumbai Indians,51,8,DJ Bravo,Sawai Mansingh Stadium,2009,True
+64,2009,Chandigarh,2009-04-17,Delhi Capitals,Sunrisers Hyderabad,Delhi Capitals,field,Sunrisers Hyderabad,73,0,AB de Villiers,PCA Stadium,2009,False
+65,2009,Kolkata,2009-04-19,Kolkata Knight Riders,Punjab Kings,Kolkata Knight Riders,bat,Punjab Kings,22,6,YS Chahal,Eden Gardens,2009,False
+66,2009,Delhi,2009-04-18,Chennai Super Kings,Punjab Kings,Punjab Kings,bat,Chennai Super Kings,60,9,RG Sharma,Arun Jaitley Stadium,2009,False
+67,2009,Mumbai,2009-04-05,Punjab Kings,Mumbai Indians,Mumbai Indians,bat,Mumbai Indians,11,9,DJ Bravo,Wankhede Stadium,2009,True
+68,2009,Mumbai,2009-04-22,Delhi Capitals,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,Delhi Capitals,55,0,MS Dhoni,Wankhede Stadium,2009,False
+69,2009,Hyderabad,2009-04-26,Chennai Super Kings,Punjab Kings,Chennai Super Kings,field,Punjab Kings,27,6,DJ Bravo,Rajiv Gandhi Stadium,2009,False
+70,2009,Jaipur,2009-04-23,Mumbai Indians,Royal Challengers Bangalore,Mumbai Indians,bat,Mumbai Indians,17,9,DJ Bravo,Sawai Mansingh Stadium,2009,True
+71,2009,Hyderabad,2009-04-26,Rajasthan Royals,Sunrisers Hyderabad,Rajasthan Royals,bat,Rajasthan Royals,43,8,V Kohli,Rajiv Gandhi Stadium,2009,True
+72,2009,Bangalore,2009-04-15,Punjab Kings,Sunrisers Hyderabad,Punjab Kings,field,Punjab Kings,33,7,YS Chahal,M Chinnaswamy Stadium,2009,True
+73,2009,Chennai,2009-04-27,Sunrisers Hyderabad,Delhi Capitals,Delhi Capitals,field,Delhi Capitals,55,5,SK Raina,MA Chidambaram Stadium,2009,True
+74,2009,Kolkata,2009-04-24,Kolkata Knight Riders,Rajasthan Royals,Rajasthan Royals,field,Rajasthan Royals,54,8,SL Malinga,Eden Gardens,2009,True
+75,2009,Kolkata,2009-04-04,Mumbai Indians,Chennai Super Kings,Chennai Super Kings,field,Chennai Super Kings,78,5,DJ Bravo,Eden Gardens,2009,True
+76,2009,Chennai,2009-04-19,Delhi Capitals,Royal Challengers Bangalore,Delhi Capitals,bat,Royal Challengers Bangalore,44,4,DJ Bravo,MA Chidambaram Stadium,2009,False
+77,2009,Mumbai,2009-04-26,Delhi Capitals,Punjab Kings,Delhi Capitals,field,Delhi Capitals,13,5,SK Raina,Wankhede Stadium,2009,True
+78,2009,Chennai,2009-04-05,Chennai Super Kings,Mumbai Indians,Mumbai Indians,field,Mumbai Indians,22,9,AB de Villiers,MA Chidambaram Stadium,2009,True
+79,2009,Kolkata,2009-04-15,Sunrisers Hyderabad,Rajasthan Royals,Sunrisers Hyderabad,bat,Sunrisers Hyderabad,23,5,SL Malinga,Eden Gardens,2009,True
+80,2009,Mumbai,2009-04-02,Rajasthan Royals,Punjab Kings,Rajasthan Royals,field,Rajasthan Royals,75,2,RG Sharma,Wankhede Stadium,2009,True
+81,2009,Hyderabad,2009-04-03,Chennai Super Kings,Punjab Kings,Chennai Super Kings,field,Punjab Kings,36,4,RG Sharma,Rajiv Gandhi Stadium,2009,False
+82,2009,Chandigarh,2009-04-07,Punjab Kings,Rajasthan Royals,Punjab Kings,field,Rajasthan Royals,13,2,SK Raina,PCA Stadium,2009,False
+83,2009,Delhi,2009-04-08,Chennai Super Kings,Kolkata Knight Riders,Chennai Super Kings,field,Kolkata Knight Riders,50,6,RG Sharma,Arun Jaitley Stadium,2009,False
+84,2009,Delhi,2009-04-01,Mumbai Indians,Delhi Capitals,Delhi Capitals,bat,Mumbai Indians,26,3,SK Raina,Arun Jaitley Stadium,2009,False
+85,2009,Hyderabad,2009-04-02,Chennai Super Kings,Royal Challengers Bangalore,Chennai Super Kings,field,Royal Challengers Bangalore,9,4,RG Sharma,Rajiv Gandhi Stadium,2009,False
+86,2009,Chandigarh,2009-04-15,Rajasthan Royals,Punjab Kings,Rajasthan Royals,field,Punjab Kings,28,7,SK Raina,PCA Stadium,2009,False
+87,2009,Bangalore,2009-04-04,Kolkata Knight Riders,Punjab Kings,Kolkata Knight Riders,bat,Kolkata Knight Riders,25,4,AB de Villiers,M Chinnaswamy Stadium,2009,True
+88,2009,Hyderabad,2009-04-18,Mumbai Indians,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,Royal Challengers Bangalore,59,3,YS Chahal,Rajiv Gandhi Stadium,2009,True
+89,2009,Delhi,2009-04-14,Punjab Kings,Sunrisers Hyderabad,Punjab Kings,field,Punjab Kings,39,8,DJ Bravo,Arun Jaitley Stadium,2009,True
+90,2009,Mumbai,2009-04-01,Royal Challengers Bangalore,Punjab Kings,Punjab Kings,field,Royal Challengers Bangalore,62,5,SL Malinga,Wankhede Stadium,2009,False
+91,2009,Chennai,2009-04-09,Punjab Kings,Chennai Super Kings,Chennai Super Kings,bat,Punjab Kings,34,3,V Kohli,MA Chidambaram Stadium,2009,False
+92,2009,Chandigarh,2009-04-11,Royal Challengers Bangalore,Mumbai Indians,Mumbai Indians,bat,Royal Challengers Bangalore,58,2,DJ Bravo,PCA Stadium,2009,False
+93,2009,Hyderabad,2009-04-26,Chennai Super Kings,Kolkata Knight Riders,Chennai Super Kings,bat,Chennai Super Kings,27,1,SK Raina,Rajiv Gandhi Stadium,2009,True
+94,2009,Jaipur,2009-04-29,Kolkata Knight Riders,Chennai Super Kings,Chennai Super Kings,field,Chennai Super Kings,48,6,V Kohli,Sawai Mansingh Stadium,2009,True
+95,2009,Mumbai,2009-04-13,Mumbai Indians,Chennai Super Kings,Chennai Super Kings,field,Mumbai Indians,29,7,RG Sharma,Wankhede Stadium,2009,False
+96,2009,Chennai,2009-04-06,Rajasthan Royals,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Rajasthan Royals,50,3,V Kohli,MA Chidambaram Stadium,2009,False
+97,2009,Jaipur,2009-04-23,Mumbai Indians,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Mumbai Indians,31,1,SL Malinga,Sawai Mansingh Stadium,2009,False
+98,2009,Hyderabad,2009-04-25,Chennai Super Kings,Sunrisers Hyderabad,Chennai Super Kings,bat,Sunrisers Hyderabad,66,2,V Kohli,Rajiv Gandhi Stadium,2009,False
+99,2009,Chandigarh,2009-04-04,Mumbai Indians,Delhi Capitals,Delhi Capitals,field,Mumbai Indians,36,5,SK Raina,PCA Stadium,2009,False
+100,2009,Delhi,2009-04-19,Delhi Capitals,Royal Challengers Bangalore,Delhi Capitals,bat,Royal Challengers Bangalore,35,1,MS Dhoni,Arun Jaitley Stadium,2009,False
+101,2009,Jaipur,2009-04-12,Sunrisers Hyderabad,Punjab Kings,Punjab Kings,bat,Sunrisers Hyderabad,19,4,SK Raina,Sawai Mansingh Stadium,2009,False
+102,2009,Chandigarh,2009-04-17,Royal Challengers Bangalore,Delhi Capitals,Delhi Capitals,field,Delhi Capitals,73,7,RG Sharma,PCA Stadium,2009,True
+103,2009,Delhi,2009-04-25,Royal Challengers Bangalore,Delhi Capitals,Royal Challengers Bangalore,field,Delhi Capitals,72,5,DJ Bravo,Arun Jaitley Stadium,2009,False
+104,2009,Kolkata,2009-04-06,Rajasthan Royals,Punjab Kings,Punjab Kings,bat,Rajasthan Royals,17,4,MS Dhoni,Eden Gardens,2009,False
+105,2009,Jaipur,2009-04-21,Delhi Capitals,Kolkata Knight Riders,Kolkata Knight Riders,field,Kolkata Knight Riders,26,8,SL Malinga,Sawai Mansingh Stadium,2009,True
+106,2009,Mumbai,2009-04-26,Punjab Kings,Rajasthan Royals,Punjab Kings,field,Punjab Kings,61,9,DJ Bravo,Wankhede Stadium,2009,True
+107,2009,Delhi,2009-04-21,Rajasthan Royals,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,Sunrisers Hyderabad,10,7,RG Sharma,Arun Jaitley Stadium,2009,True
+108,2009,Chandigarh,2009-04-22,Sunrisers Hyderabad,Chennai Super Kings,Chennai Super Kings,bat,Sunrisers Hyderabad,21,4,YS Chahal,PCA Stadium,2009,False
+109,2009,Kolkata,2009-04-13,Punjab Kings,Rajasthan Royals,Punjab Kings,bat,Rajasthan Royals,72,9,MS Dhoni,Eden Gardens,2009,False
+110,2009,Mumbai,2009-04-07,Chennai Super Kings,Kolkata Knight Riders,Chennai Super Kings,field,Kolkata Knight Riders,34,2,MS Dhoni,Wankhede Stadium,2009,False
+111,2009,Bangalore,2009-04-27,Mumbai Indians,Punjab Kings,Punjab Kings,bat,Mumbai Indians,48,0,MS Dhoni,M Chinnaswamy Stadium,2009,False
+112,2009,Jaipur,2009-04-05,Sunrisers Hyderabad,Delhi Capitals,Sunrisers Hyderabad,bat,Sunrisers Hyderabad,79,5,YS Chahal,Sawai Mansingh Stadium,2009,True
+113,2009,Jaipur,2009-04-10,Sunrisers Hyderabad,Rajasthan Royals,Sunrisers Hyderabad,bat,Rajasthan Royals,15,6,V Kohli,Sawai Mansingh Stadium,2009,False
+114,2009,Kolkata,2009-04-16,Royal Challengers Bangalore,Mumbai Indians,Royal Challengers Bangalore,bat,Royal Challengers Bangalore,71,1,RG Sharma,Eden Gardens,2009,True
+115,2009,Mumbai,2009-04-14,Mumbai Indians,Sunrisers Hyderabad,Mumbai Indians,field,Mumbai Indians,30,7,RG Sharma,Wankhede Stadium,2009,True
+116,2009,Jaipur,2009-04-12,Sunrisers Hyderabad,Rajasthan Royals,Rajasthan Royals,field,Sunrisers Hyderabad,38,7,V Kohli,Sawai Mansingh Stadium,2009,False
+117,2009,Bangalore,2009-04-02,Kolkata Knight Riders,Punjab Kings,Punjab Kings,bat,Punjab Kings,54,2,MS Dhoni,M Chinnaswamy Stadium,2009,True
+118,2009,Jaipur,2009-04-14,Royal Challengers Bangalore,Rajasthan Royals,Rajasthan Royals,bat,Royal Challengers Bangalore,28,0,SK Raina,Sawai Mansingh Stadium,2009,False
+119,2009,Jaipur,2009-04-07,Chennai Super Kings,Rajasthan Royals,Rajasthan Royals,field,Chennai Super Kings,4,0,DJ Bravo,Sawai Mansingh Stadium,2009,False
+120,2009,Mumbai,2009-04-21,Punjab Kings,Rajasthan Royals,Punjab Kings,bat,Rajasthan Royals,78,8,SL Malinga,Wankhede Stadium,2009,False
+121,2009,Bangalore,2009-04-06,Delhi Capitals,Rajasthan Royals,Delhi Capitals,bat,Delhi Capitals,38,7,SL Malinga,M Chinnaswamy Stadium,2009,True
+122,2009,Chandigarh,2009-04-20,Royal Challengers Bangalore,Rajasthan Royals,Rajasthan Royals,field,Royal Challengers Bangalore,62,5,SK Raina,PCA Stadium,2009,False
+123,2009,Chennai,2009-04-03,Royal Challengers Bangalore,Mumbai Indians,Mumbai Indians,bat,Royal Challengers Bangalore,5,4,SK Raina,MA Chidambaram Stadium,2009,False
+124,2009,Kolkata,2009-04-18,Royal Challengers Bangalore,Delhi Capitals,Royal Challengers Bangalore,bat,Delhi Capitals,61,0,YS Chahal,Eden Gardens,2009,False
+125,2010,Hyderabad,2010-04-05,Chennai Super Kings,Rajasthan Royals,Chennai Super Kings,bat,Rajasthan Royals,10,8,YS Chahal,Rajiv Gandhi Stadium,2010,False
+126,2010,Mumbai,2010-04-15,Chennai Super Kings,Sunrisers Hyderabad,Sunrisers Hyderabad,field,Sunrisers Hyderabad,39,8,SK Raina,Wankhede Stadium,2010,True
+127,2010,Chennai,2010-04-18,Mumbai Indians,Delhi Capitals,Mumbai Indians,bat,Delhi Capitals,69,4,AB de Villiers,MA Chidambaram Stadium,2010,False
+128,2010,Hyderabad,2010-04-29,Kolkata Knight Riders,Chennai Super Kings,Chennai Super Kings,bat,Chennai Super Kings,57,2,YS Chahal,Rajiv Gandhi Stadium,2010,True
+129,2010,Chandigarh,2010-04-28,Sunrisers Hyderabad,Rajasthan Royals,Rajasthan Royals,bat,Rajasthan Royals,58,8,SK Raina,PCA Stadium,2010,True
+130,2010,Delhi,2010-04-11,Royal Challengers Bangalore,Sunrisers Hyderabad,Sunrisers Hyderabad,field,Royal Challengers Bangalore,44,9,V Kohli,Arun Jaitley Stadium,2010,False
+131,2010,Chennai,2010-04-04,Delhi Capitals,Mumbai Indians,Mumbai Indians,bat,Delhi Capitals,1,6,MS Dhoni,MA Chidambaram Stadium,2010,False
+132,2010,Bangalore,2010-04-24,Chennai Super Kings,Rajasthan Royals,Rajasthan Royals,bat,Rajasthan Royals,34,5,RG Sharma,M Chinnaswamy Stadium,2010,True
+133,2010,Hyderabad,2010-04-05,Kolkata Knight Riders,Delhi Capitals,Delhi Capitals,field,Kolkata Knight Riders,21,3,AB de Villiers,Rajiv Gandhi Stadium,2010,False
+134,2010,Hyderabad,2010-04-01,Delhi Capitals,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,Sunrisers Hyderabad,21,9,YS Chahal,Rajiv Gandhi Stadium,2010,True
+135,2010,Jaipur,2010-04-29,Sunrisers Hyderabad,Mumbai Indians,Mumbai Indians,bat,Mumbai Indians,10,0,DJ Bravo,Sawai Mansingh Stadium,2010,True
+136,2010,Delhi,2010-04-04,Mumbai Indians,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Royal Challengers Bangalore,12,8,SL Malinga,Arun Jaitley Stadium,2010,True
+137,2010,Kolkata,2010-04-27,Royal Challengers Bangalore,Mumbai Indians,Mumbai Indians,field,Mumbai Indians,66,0,DJ Bravo,Eden Gardens,2010,True
+138,2010,Mumbai,2010-04-05,Chennai Super Kings,Rajasthan Royals,Rajasthan Royals,field,Chennai Super Kings,2,0,MS Dhoni,Wankhede Stadium,2010,False
+139,2010,Jaipur,2010-04-12,Rajasthan Royals,Punjab Kings,Punjab Kings,field,Punjab Kings,79,7,AB de Villiers,Sawai Mansingh Stadium,2010,True
+140,2010,Jaipur,2010-04-03,Chennai Super Kings,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Royal Challengers Bangalore,63,4,YS Chahal,Sawai Mansingh Stadium,2010,True
+141,2010,Mumbai,2010-04-12,Delhi Capitals,Mumbai Indians,Mumbai Indians,field,Delhi Capitals,8,5,YS Chahal,Wankhede Stadium,2010,False
+142,2010,Delhi,2010-04-17,Rajasthan Royals,Kolkata Knight Riders,Kolkata Knight Riders,bat,Kolkata Knight Riders,71,4,MS Dhoni,Arun Jaitley Stadium,2010,True
+143,2010,Chandigarh,2010-04-11,Rajasthan Royals,Delhi Capitals,Delhi Capitals,field,Rajasthan Royals,50,7,V Kohli,PCA Stadium,2010,False
+144,2010,Bangalore,2010-04-01,Kolkata Knight Riders,Chennai Super Kings,Chennai Super Kings,field,Chennai Super Kings,1,0,V Kohli,M Chinnaswamy Stadium,2010,True
+145,2010,Jaipur,2010-04-26,Royal Challengers Bangalore,Kolkata Knight Riders,Royal Challengers Bangalore,field,Kolkata Knight Riders,45,9,MS Dhoni,Sawai Mansingh Stadium,2010,False
+146,2010,Mumbai,2010-04-06,Sunrisers Hyderabad,Delhi Capitals,Sunrisers Hyderabad,bat,Delhi Capitals,72,6,SL Malinga,Wankhede Stadium,2010,False
+147,2010,Jaipur,2010-04-27,Rajasthan Royals,Kolkata Knight Riders,Kolkata Knight Riders,field,Kolkata Knight Riders,6,3,YS Chahal,Sawai Mansingh Stadium,2010,True
+148,2010,Hyderabad,2010-04-11,Delhi Capitals,Mumbai Indians,Delhi Capitals,field,Mumbai Indians,11,6,AB de Villiers,Rajiv Gandhi Stadium,2010,False
+149,2010,Chandigarh,2010-04-29,Royal Challengers Bangalore,Rajasthan Royals,Rajasthan Royals,field,Royal Challengers Bangalore,52,6,YS Chahal,PCA Stadium,2010,False
+150,2010,Kolkata,2010-04-03,Rajasthan Royals,Mumbai Indians,Mumbai Indians,field,Rajasthan Royals,27,9,RG Sharma,Eden Gardens,2010,False
+151,2010,Delhi,2010-04-24,Royal Challengers Bangalore,Chennai Super Kings,Royal Challengers Bangalore,bat,Chennai Super Kings,19,4,AB de Villiers,Arun Jaitley Stadium,2010,False
+152,2010,Bangalore,2010-04-26,Kolkata Knight Riders,Mumbai Indians,Kolkata Knight Riders,field,Kolkata Knight Riders,65,1,AB de Villiers,M Chinnaswamy Stadium,2010,True
+153,2010,Delhi,2010-04-18,Mumbai Indians,Royal Challengers Bangalore,Mumbai Indians,field,Mumbai Indians,39,4,SL Malinga,Arun Jaitley Stadium,2010,True
+154,2010,Hyderabad,2010-04-02,Rajasthan Royals,Punjab Kings,Punjab Kings,field,Punjab Kings,36,4,DJ Bravo,Rajiv Gandhi Stadium,2010,True
+155,2010,Bangalore,2010-04-02,Punjab Kings,Chennai Super Kings,Chennai Super Kings,bat,Punjab Kings,69,0,RG Sharma,M Chinnaswamy Stadium,2010,False
+156,2010,Bangalore,2010-04-24,Delhi Capitals,Sunrisers Hyderabad,Delhi Capitals,bat,Sunrisers Hyderabad,35,6,SL Malinga,M Chinnaswamy Stadium,2010,False
+157,2010,Bangalore,2010-04-09,Mumbai Indians,Delhi Capitals,Delhi Capitals,bat,Delhi Capitals,0,4,AB de Villiers,M Chinnaswamy Stadium,2010,True
+158,2010,Delhi,2010-04-15,Sunrisers Hyderabad,Rajasthan Royals,Rajasthan Royals,bat,Sunrisers Hyderabad,75,4,V Kohli,Arun Jaitley Stadium,2010,False
+159,2010,Mumbai,2010-04-05,Delhi Capitals,Chennai Super Kings,Chennai Super Kings,field,Chennai Super Kings,19,9,SK Raina,Wankhede Stadium,2010,True
+160,2010,Hyderabad,2010-04-12,Chennai Super Kings,Royal Challengers Bangalore,Chennai Super Kings,bat,Chennai Super Kings,19,4,MS Dhoni,Rajiv Gandhi Stadium,2010,True
+161,2010,Chandigarh,2010-04-15,Sunrisers Hyderabad,Royal Challengers Bangalore,Sunrisers Hyderabad,bat,Sunrisers Hyderabad,42,1,SL Malinga,PCA Stadium,2010,True
+162,2010,Chennai,2010-04-21,Mumbai Indians,Kolkata Knight Riders,Kolkata Knight Riders,bat,Kolkata Knight Riders,0,6,YS Chahal,MA Chidambaram Stadium,2010,True
+163,2010,Hyderabad,2010-04-18,Rajasthan Royals,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,Royal Challengers Bangalore,16,9,YS Chahal,Rajiv Gandhi Stadium,2010,True
+164,2010,Kolkata,2010-04-16,Delhi Capitals,Chennai Super Kings,Chennai Super Kings,bat,Delhi Capitals,13,4,YS Chahal,Eden Gardens,2010,False
+165,2010,Mumbai,2010-04-09,Rajasthan Royals,Kolkata Knight Riders,Kolkata Knight Riders,bat,Rajasthan Royals,47,8,SK Raina,Wankhede Stadium,2010,False
+166,2010,Hyderabad,2010-04-19,Punjab Kings,Sunrisers Hyderabad,Sunrisers Hyderabad,field,Sunrisers Hyderabad,69,1,MS Dhoni,Rajiv Gandhi Stadium,2010,True
+167,2010,Mumbai,2010-04-21,Royal Challengers Bangalore,Chennai Super Kings,Chennai Super Kings,field,Royal Challengers Bangalore,14,0,AB de Villiers,Wankhede Stadium,2010,False
+168,2010,Mumbai,2010-04-03,Punjab Kings,Sunrisers Hyderabad,Punjab Kings,bat,Sunrisers Hyderabad,43,5,MS Dhoni,Wankhede Stadium,2010,False
+169,2010,Chandigarh,2010-04-16,Rajasthan Royals,Mumbai Indians,Rajasthan Royals,bat,Mumbai Indians,65,5,AB de Villiers,PCA Stadium,2010,False
+170,2010,Bangalore,2010-04-04,Kolkata Knight Riders,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,Kolkata Knight Riders,14,6,DJ Bravo,M Chinnaswamy Stadium,2010,False
+171,2010,Chandigarh,2010-04-15,Rajasthan Royals,Punjab Kings,Rajasthan Royals,bat,Rajasthan Royals,14,8,AB de Villiers,PCA Stadium,2010,True
+172,2010,Bangalore,2010-04-16,Rajasthan Royals,Sunrisers Hyderabad,Sunrisers Hyderabad,field,Rajasthan Royals,51,2,YS Chahal,M Chinnaswamy Stadium,2010,False
+173,2010,Hyderabad,2010-04-11,Sunrisers Hyderabad,Kolkata Knight Riders,Kolkata Knight Riders,field,Sunrisers Hyderabad,6,9,SL Malinga,Rajiv Gandhi Stadium,2010,False
+174,2010,Hyderabad,2010-04-07,Royal Challengers Bangalore,Kolkata Knight Riders,Kolkata Knight Riders,field,Kolkata Knight Riders,53,0,AB de Villiers,Rajiv Gandhi Stadium,2010,True
+175,2010,Bangalore,2010-04-09,Royal Challengers Bangalore,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,Sunrisers Hyderabad,25,8,SL Malinga,M Chinnaswamy Stadium,2010,True
+176,2010,Chennai,2010-04-24,Kolkata Knight Riders,Royal Challengers Bangalore,Kolkata Knight Riders,bat,Royal Challengers Bangalore,18,3,AB de Villiers,MA Chidambaram Stadium,2010,False
+177,2010,Jaipur,2010-04-17,Royal Challengers Bangalore,Sunrisers Hyderabad,Royal Challengers Bangalore,field,Royal Challengers Bangalore,32,6,SK Raina,Sawai Mansingh Stadium,2010,True
+178,2010,Hyderabad,2010-04-13,Punjab Kings,Chennai Super Kings,Punjab Kings,field,Punjab Kings,56,8,MS Dhoni,Rajiv Gandhi Stadium,2010,True
+179,2010,Mumbai,2010-04-11,Mumbai Indians,Royal Challengers Bangalore,Mumbai Indians,bat,Mumbai Indians,23,2,AB de Villiers,Wankhede Stadium,2010,True
+180,2010,Chandigarh,2010-04-01,Royal Challengers Bangalore,Kolkata Knight Riders,Kolkata Knight Riders,bat,Royal Challengers Bangalore,69,8,SL Malinga,PCA Stadium,2010,False
+181,2010,Chandigarh,2010-04-06,Kolkata Knight Riders,Rajasthan Royals,Kolkata Knight Riders,field,Kolkata Knight Riders,71,1,RG Sharma,PCA Stadium,2010,True
+182,2010,Chennai,2010-04-06,Mumbai Indians,Rajasthan Royals,Rajasthan Royals,bat,Rajasthan Royals,34,1,SL Malinga,MA Chidambaram Stadium,2010,True
+183,2011,Jaipur,2011-04-16,Punjab Kings,Kolkata Knight Riders,Punjab Kings,bat,Punjab Kings,61,8,SL Malinga,Sawai Mansingh Stadium,2011,True
+184,2011,Bangalore,2011-04-19,Sunrisers Hyderabad,Chennai Super Kings,Chennai Super Kings,bat,Sunrisers Hyderabad,4,3,YS Chahal,M Chinnaswamy Stadium,2011,False
+185,2011,Chandigarh,2011-04-07,Kolkata Knight Riders,Rajasthan Royals,Rajasthan Royals,field,Rajasthan Royals,31,0,SK Raina,PCA Stadium,2011,True
+186,2011,Chennai,2011-04-13,Kolkata Knight Riders,Delhi Capitals,Delhi Capitals,bat,Kolkata Knight Riders,65,8,SK Raina,MA Chidambaram Stadium,2011,False
+187,2011,Chennai,2011-04-04,Punjab Kings,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Punjab Kings,54,5,RG Sharma,MA Chidambaram Stadium,2011,False
+188,2011,Hyderabad,2011-04-18,Delhi Capitals,Rajasthan Royals,Delhi Capitals,bat,Rajasthan Royals,44,2,DJ Bravo,Rajiv Gandhi Stadium,2011,False
+189,2011,Delhi,2011-04-03,Mumbai Indians,Rajasthan Royals,Rajasthan Royals,bat,Mumbai Indians,65,1,RG Sharma,Arun Jaitley Stadium,2011,False
+190,2011,Hyderabad,2011-04-01,Kolkata Knight Riders,Mumbai Indians,Mumbai Indians,bat,Kolkata Knight Riders,35,0,DJ Bravo,Rajiv Gandhi Stadium,2011,False
+191,2011,Delhi,2011-04-21,Chennai Super Kings,Mumbai Indians,Chennai Super Kings,field,Chennai Super Kings,7,4,MS Dhoni,Arun Jaitley Stadium,2011,True
+192,2011,Delhi,2011-04-28,Chennai Super Kings,Kolkata Knight Riders,Kolkata Knight Riders,field,Kolkata Knight Riders,62,5,YS Chahal,Arun Jaitley Stadium,2011,True
+193,2011,Kolkata,2011-04-02,Punjab Kings,Mumbai Indians,Punjab Kings,bat,Punjab Kings,9,8,MS Dhoni,Eden Gardens,2011,True
+194,2011,Kolkata,2011-04-21,Punjab Kings,Mumbai Indians,Punjab Kings,bat,Punjab Kings,72,2,SL Malinga,Eden Gardens,2011,True
+195,2011,Bangalore,2011-04-20,Sunrisers Hyderabad,Chennai Super Kings,Sunrisers Hyderabad,bat,Sunrisers Hyderabad,51,3,AB de Villiers,M Chinnaswamy Stadium,2011,True
+196,2011,Jaipur,2011-04-27,Mumbai Indians,Punjab Kings,Punjab Kings,bat,Mumbai Indians,13,6,SK Raina,Sawai Mansingh Stadium,2011,False
+197,2011,Delhi,2011-04-10,Royal Challengers Bangalore,Mumbai Indians,Mumbai Indians,field,Royal Challengers Bangalore,57,7,SL Malinga,Arun Jaitley Stadium,2011,False
+198,2011,Delhi,2011-04-13,Kolkata Knight Riders,Rajasthan Royals,Kolkata Knight Riders,bat,Rajasthan Royals,31,3,V Kohli,Arun Jaitley Stadium,2011,False
+199,2011,Chennai,2011-04-04,Sunrisers Hyderabad,Chennai Super Kings,Chennai Super Kings,bat,Sunrisers Hyderabad,33,3,YS Chahal,MA Chidambaram Stadium,2011,False
+200,2011,Delhi,2011-04-17,Sunrisers Hyderabad,Rajasthan Royals,Rajasthan Royals,bat,Rajasthan Royals,63,0,YS Chahal,Arun Jaitley Stadium,2011,True
+201,2011,Chandigarh,2011-04-28,Delhi Capitals,Kolkata Knight Riders,Kolkata Knight Riders,field,Kolkata Knight Riders,20,6,MS Dhoni,PCA Stadium,2011,True
+202,2011,Kolkata,2011-04-05,Royal Challengers Bangalore,Chennai Super Kings,Royal Challengers Bangalore,field,Royal Challengers Bangalore,31,0,SL Malinga,Eden Gardens,2011,True
+203,2011,Mumbai,2011-04-05,Chennai Super Kings,Rajasthan Royals,Rajasthan Royals,bat,Rajasthan Royals,19,4,YS Chahal,Wankhede Stadium,2011,True
+204,2011,Kolkata,2011-04-11,Punjab Kings,Mumbai Indians,Punjab Kings,bat,Mumbai Indians,57,4,SK Raina,Eden Gardens,2011,False
+205,2011,Mumbai,2011-04-02,Delhi Capitals,Rajasthan Royals,Rajasthan Royals,field,Delhi Capitals,78,1,RG Sharma,Wankhede Stadium,2011,False
+206,2011,Hyderabad,2011-04-18,Delhi Capitals,Kolkata Knight Riders,Delhi Capitals,field,Delhi Capitals,9,4,AB de Villiers,Rajiv Gandhi Stadium,2011,True
+207,2011,Chennai,2011-04-11,Punjab Kings,Sunrisers Hyderabad,Sunrisers Hyderabad,field,Sunrisers Hyderabad,9,0,YS Chahal,MA Chidambaram Stadium,2011,True
+208,2011,Chennai,2011-04-22,Delhi Capitals,Punjab Kings,Punjab Kings,field,Delhi Capitals,29,3,SK Raina,MA Chidambaram Stadium,2011,False
+209,2011,Jaipur,2011-04-07,Chennai Super Kings,Rajasthan Royals,Rajasthan Royals,field,Rajasthan Royals,11,8,SL Malinga,Sawai Mansingh Stadium,2011,True
+210,2011,Bangalore,2011-04-11,Mumbai Indians,Kolkata Knight Riders,Kolkata Knight Riders,bat,Mumbai Indians,21,8,DJ Bravo,M Chinnaswamy Stadium,2011,False
+211,2011,Chennai,2011-04-15,Punjab Kings,Kolkata Knight Riders,Punjab Kings,field,Punjab Kings,22,7,AB de Villiers,MA Chidambaram Stadium,2011,True
+212,2011,Kolkata,2011-04-23,Rajasthan Royals,Chennai Super Kings,Rajasthan Royals,bat,Chennai Super Kings,28,6,AB de Villiers,Eden Gardens,2011,False
+213,2011,Bangalore,2011-04-08,Kolkata Knight Riders,Royal Challengers Bangalore,Kolkata Knight Riders,bat,Kolkata Knight Riders,63,9,MS Dhoni,M Chinnaswamy Stadium,2011,True
+214,2011,Mumbai,2011-04-16,Punjab Kings,Rajasthan Royals,Punjab Kings,bat,Rajasthan Royals,12,8,AB de Villiers,Wankhede Stadium,2011,False
+215,2011,Mumbai,2011-04-02,Mumbai Indians,Kolkata Knight Riders,Mumbai Indians,field,Kolkata Knight Riders,52,8,AB de Villiers,Wankhede Stadium,2011,False
+216,2011,Bangalore,2011-04-10,Royal Challengers Bangalore,Delhi Capitals,Royal Challengers Bangalore,bat,Delhi Capitals,23,5,RG Sharma,M Chinnaswamy Stadium,2011,False
+217,2011,Bangalore,2011-04-28,Royal Challengers Bangalore,Mumbai Indians,Mumbai Indians,field,Mumbai Indians,56,3,V Kohli,M Chinnaswamy Stadium,2011,True
+218,2011,Jaipur,2011-04-20,Mumbai Indians,Sunrisers Hyderabad,Mumbai Indians,field,Sunrisers Hyderabad,3,7,DJ Bravo,Sawai Mansingh Stadium,2011,False
+219,2011,Jaipur,2011-04-14,Mumbai Indians,Delhi Capitals,Delhi Capitals,bat,Mumbai Indians,21,7,SK Raina,Sawai Mansingh Stadium,2011,False
+220,2011,Jaipur,2011-04-17,Mumbai Indians,Rajasthan Royals,Mumbai Indians,field,Rajasthan Royals,54,0,MS Dhoni,Sawai Mansingh Stadium,2011,False
+221,2011,Hyderabad,2011-04-13,Chennai Super Kings,Sunrisers Hyderabad,Chennai Super Kings,bat,Sunrisers Hyderabad,32,0,DJ Bravo,Rajiv Gandhi Stadium,2011,False
+222,2011,Mumbai,2011-04-20,Chennai Super Kings,Mumbai Indians,Mumbai Indians,field,Chennai Super Kings,60,9,MS Dhoni,Wankhede Stadium,2011,False
+223,2011,Kolkata,2011-04-13,Rajasthan Royals,Sunrisers Hyderabad,Rajasthan Royals,field,Rajasthan Royals,50,4,RG Sharma,Eden Gardens,2011,True
+224,2011,Mumbai,2011-04-21,Delhi Capitals,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,Royal Challengers Bangalore,73,4,AB de Villiers,Wankhede Stadium,2011,True
+225,2011,Mumbai,2011-04-22,Punjab Kings,Delhi Capitals,Punjab Kings,field,Delhi Capitals,45,8,SL Malinga,Wankhede Stadium,2011,False
+226,2011,Kolkata,2011-04-23,Rajasthan Royals,Kolkata Knight Riders,Kolkata Knight Riders,field,Rajasthan Royals,13,7,MS Dhoni,Eden Gardens,2011,False
+227,2011,Chandigarh,2011-04-11,Royal Challengers Bangalore,Kolkata Knight Riders,Royal Challengers Bangalore,bat,Kolkata Knight Riders,56,4,AB de Villiers,PCA Stadium,2011,False
+228,2011,Jaipur,2011-04-21,Rajasthan Royals,Delhi Capitals,Delhi Capitals,bat,Delhi Capitals,41,9,AB de Villiers,Sawai Mansingh Stadium,2011,True
+229,2011,Chennai,2011-04-05,Kolkata Knight Riders,Royal Challengers Bangalore,Kolkata Knight Riders,bat,Kolkata Knight Riders,48,2,RG Sharma,MA Chidambaram Stadium,2011,True
+230,2011,Jaipur,2011-04-10,Chennai Super Kings,Kolkata Knight Riders,Kolkata Knight Riders,bat,Kolkata Knight Riders,70,5,SL Malinga,Sawai Mansingh Stadium,2011,True
+231,2011,Mumbai,2011-04-17,Kolkata Knight Riders,Rajasthan Royals,Kolkata Knight Riders,bat,Rajasthan Royals,69,5,MS Dhoni,Wankhede Stadium,2011,False
+232,2011,Chennai,2011-04-16,Punjab Kings,Kolkata Knight Riders,Punjab Kings,field,Kolkata Knight Riders,50,6,DJ Bravo,MA Chidambaram Stadium,2011,False
+233,2011,Mumbai,2011-04-07,Delhi Capitals,Mumbai Indians,Mumbai Indians,bat,Delhi Capitals,20,3,MS Dhoni,Wankhede Stadium,2011,False
+234,2011,Hyderabad,2011-04-20,Mumbai Indians,Delhi Capitals,Delhi Capitals,bat,Mumbai Indians,13,8,YS Chahal,Rajiv Gandhi Stadium,2011,False
+235,2011,Chandigarh,2011-04-12,Rajasthan Royals,Delhi Capitals,Delhi Capitals,field,Rajasthan Royals,41,3,RG Sharma,PCA Stadium,2011,False
+236,2011,Kolkata,2011-04-24,Punjab Kings,Delhi Capitals,Punjab Kings,bat,Punjab Kings,11,9,YS Chahal,Eden Gardens,2011,True
+237,2011,Jaipur,2011-04-15,Chennai Super Kings,Kolkata Knight Riders,Kolkata Knight Riders,bat,Chennai Super Kings,47,7,MS Dhoni,Sawai Mansingh Stadium,2011,False
+238,2011,Kolkata,2011-04-18,Mumbai Indians,Delhi Capitals,Mumbai Indians,bat,Mumbai Indians,39,5,V Kohli,Eden Gardens,2011,True
+239,2011,Hyderabad,2011-04-22,Chennai Super Kings,Rajasthan Royals,Rajasthan Royals,field,Rajasthan Royals,18,8,AB de Villiers,Rajiv Gandhi Stadium,2011,True
+240,2011,Bangalore,2011-04-28,Chennai Super Kings,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,Royal Challengers Bangalore,58,6,YS Chahal,M Chinnaswamy Stadium,2011,True
+241,2011,Hyderabad,2011-04-05,Rajasthan Royals,Chennai Super Kings,Chennai Super Kings,field,Chennai Super Kings,60,8,AB de Villiers,Rajiv Gandhi Stadium,2011,True
+242,2011,Bangalore,2011-04-09,Rajasthan Royals,Delhi Capitals,Delhi Capitals,bat,Delhi Capitals,2,9,YS Chahal,M Chinnaswamy Stadium,2011,True
+243,2011,Jaipur,2011-04-18,Rajasthan Royals,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,Rajasthan Royals,57,8,SL Malinga,Sawai Mansingh Stadium,2011,False
+244,2011,Mumbai,2011-04-20,Rajasthan Royals,Chennai Super Kings,Rajasthan Royals,bat,Rajasthan Royals,15,1,MS Dhoni,Wankhede Stadium,2011,True
+245,2011,Jaipur,2011-04-03,Punjab Kings,Chennai Super Kings,Punjab Kings,bat,Chennai Super Kings,3,9,V Kohli,Sawai Mansingh Stadium,2011,False
+246,2012,Bangalore,2012-04-12,Chennai Super Kings,Punjab Kings,Punjab Kings,field,Punjab Kings,16,6,V Kohli,M Chinnaswamy Stadium,2012,True
+247,2012,Kolkata,2012-04-27,Rajasthan Royals,Sunrisers Hyderabad,Rajasthan Royals,bat,Rajasthan Royals,45,5,DJ Bravo,Eden Gardens,2012,True
+248,2012,Mumbai,2012-04-25,Punjab Kings,Mumbai Indians,Mumbai Indians,bat,Mumbai Indians,39,7,DJ Bravo,Wankhede Stadium,2012,True
+249,2012,Mumbai,2012-04-28,Royal Challengers Bangalore,Delhi Capitals,Royal Challengers Bangalore,field,Royal Challengers Bangalore,44,6,DJ Bravo,Wankhede Stadium,2012,True
+250,2012,Hyderabad,2012-04-24,Delhi Capitals,Chennai Super Kings,Delhi Capitals,bat,Chennai Super Kings,37,4,SK Raina,Rajiv Gandhi Stadium,2012,False
+251,2012,Kolkata,2012-04-21,Kolkata Knight Riders,Chennai Super Kings,Chennai Super Kings,bat,Chennai Super Kings,58,8,AB de Villiers,Eden Gardens,2012,True
+252,2012,Jaipur,2012-04-23,Punjab Kings,Delhi Capitals,Delhi Capitals,bat,Delhi Capitals,15,0,YS Chahal,Sawai Mansingh Stadium,2012,True
+253,2012,Delhi,2012-04-16,Mumbai Indians,Delhi Capitals,Mumbai Indians,bat,Mumbai Indians,19,4,RG Sharma,Arun Jaitley Stadium,2012,True
+254,2012,Chennai,2012-04-24,Chennai Super Kings,Kolkata Knight Riders,Kolkata Knight Riders,bat,Chennai Super Kings,64,7,SK Raina,MA Chidambaram Stadium,2012,False
+255,2012,Bangalore,2012-04-29,Delhi Capitals,Mumbai Indians,Delhi Capitals,bat,Mumbai Indians,21,7,SK Raina,M Chinnaswamy Stadium,2012,False
+256,2012,Bangalore,2012-04-04,Rajasthan Royals,Chennai Super Kings,Rajasthan Royals,bat,Chennai Super Kings,21,2,DJ Bravo,M Chinnaswamy Stadium,2012,False
+257,2012,Hyderabad,2012-04-22,Sunrisers Hyderabad,Punjab Kings,Punjab Kings,bat,Punjab Kings,24,1,V Kohli,Rajiv Gandhi Stadium,2012,True
+258,2012,Delhi,2012-04-13,Mumbai Indians,Punjab Kings,Punjab Kings,bat,Mumbai Indians,39,2,YS Chahal,Arun Jaitley Stadium,2012,False
+259,2012,Chandigarh,2012-04-11,Kolkata Knight Riders,Rajasthan Royals,Rajasthan Royals,bat,Rajasthan Royals,19,0,MS Dhoni,PCA Stadium,2012,True
+260,2012,Mumbai,2012-04-09,Sunrisers Hyderabad,Kolkata Knight Riders,Sunrisers Hyderabad,field,Kolkata Knight Riders,36,0,V Kohli,Wankhede Stadium,2012,False
+261,2012,Kolkata,2012-04-14,Chennai Super Kings,Punjab Kings,Chennai Super Kings,bat,Punjab Kings,18,0,YS Chahal,Eden Gardens,2012,False
+262,2012,Delhi,2012-04-26,Rajasthan Royals,Chennai Super Kings,Rajasthan Royals,field,Rajasthan Royals,68,7,V Kohli,Arun Jaitley Stadium,2012,True
+263,2012,Chennai,2012-04-02,Chennai Super Kings,Mumbai Indians,Chennai Super Kings,field,Mumbai Indians,67,0,SL Malinga,MA Chidambaram Stadium,2012,False
+264,2012,Jaipur,2012-04-09,Rajasthan Royals,Punjab Kings,Punjab Kings,field,Rajasthan Royals,38,1,SL Malinga,Sawai Mansingh Stadium,2012,False
+265,2012,Kolkata,2012-04-22,Punjab Kings,Rajasthan Royals,Rajasthan Royals,field,Rajasthan Royals,72,8,SL Malinga,Eden Gardens,2012,True
+266,2012,Hyderabad,2012-04-08,Delhi Capitals,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,Sunrisers Hyderabad,1,0,V Kohli,Rajiv Gandhi Stadium,2012,True
+267,2012,Delhi,2012-04-17,Chennai Super Kings,Rajasthan Royals,Chennai Super Kings,field,Chennai Super Kings,24,6,YS Chahal,Arun Jaitley Stadium,2012,True
+268,2012,Jaipur,2012-04-09,Punjab Kings,Rajasthan Royals,Rajasthan Royals,bat,Punjab Kings,52,5,MS Dhoni,Sawai Mansingh Stadium,2012,False
+269,2012,Mumbai,2012-04-23,Delhi Capitals,Mumbai Indians,Mumbai Indians,field,Delhi Capitals,74,9,RG Sharma,Wankhede Stadium,2012,False
+270,2012,Jaipur,2012-04-04,Delhi Capitals,Chennai Super Kings,Chennai Super Kings,field,Delhi Capitals,36,7,V Kohli,Sawai Mansingh Stadium,2012,False
+271,2012,Kolkata,2012-04-15,Sunrisers Hyderabad,Delhi Capitals,Delhi Capitals,field,Sunrisers Hyderabad,10,0,V Kohli,Eden Gardens,2012,False
+272,2012,Delhi,2012-04-18,Kolkata Knight Riders,Mumbai Indians,Kolkata Knight Riders,field,Kolkata Knight Riders,68,7,YS Chahal,Arun Jaitley Stadium,2012,True
+273,2012,Chandigarh,2012-04-27,Sunrisers Hyderabad,Mumbai Indians,Mumbai Indians,field,Sunrisers Hyderabad,50,1,DJ Bravo,PCA Stadium,2012,False
+274,2012,Delhi,2012-04-03,Punjab Kings,Royal Challengers Bangalore,Punjab Kings,field,Royal Challengers Bangalore,5,3,MS Dhoni,Arun Jaitley Stadium,2012,False
+275,2012,Delhi,2012-04-16,Chennai Super Kings,Punjab Kings,Punjab Kings,field,Chennai Super Kings,21,3,SK Raina,Arun Jaitley Stadium,2012,False
+276,2012,Kolkata,2012-04-03,Kolkata Knight Riders,Royal Challengers Bangalore,Kolkata Knight Riders,bat,Kolkata Knight Riders,41,1,YS Chahal,Eden Gardens,2012,True
+277,2012,Kolkata,2012-04-07,Rajasthan Royals,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,Royal Challengers Bangalore,67,2,V Kohli,Eden Gardens,2012,True
+278,2012,Delhi,2012-04-17,Punjab Kings,Chennai Super Kings,Punjab Kings,field,Punjab Kings,23,9,RG Sharma,Arun Jaitley Stadium,2012,True
+279,2012,Jaipur,2012-04-27,Chennai Super Kings,Kolkata Knight Riders,Kolkata Knight Riders,field,Chennai Super Kings,10,5,SK Raina,Sawai Mansingh Stadium,2012,False
+280,2012,Chandigarh,2012-04-20,Punjab Kings,Mumbai Indians,Mumbai Indians,bat,Punjab Kings,40,9,AB de Villiers,PCA Stadium,2012,False
+281,2012,Hyderabad,2012-04-11,Delhi Capitals,Rajasthan Royals,Delhi Capitals,field,Rajasthan Royals,32,7,SL Malinga,Rajiv Gandhi Stadium,2012,False
+282,2012,Kolkata,2012-04-18,Royal Challengers Bangalore,Delhi Capitals,Royal Challengers Bangalore,bat,Delhi Capitals,50,3,SL Malinga,Eden Gardens,2012,False
+283,2012,Chandigarh,2012-04-19,Chennai Super Kings,Rajasthan Royals,Chennai Super Kings,bat,Rajasthan Royals,62,5,RG Sharma,PCA Stadium,2012,False
+284,2012,Delhi,2012-04-22,Mumbai Indians,Chennai Super Kings,Chennai Super Kings,field,Chennai Super Kings,42,2,DJ Bravo,Arun Jaitley Stadium,2012,True
+285,2012,Hyderabad,2012-04-25,Kolkata Knight Riders,Mumbai Indians,Mumbai Indians,bat,Mumbai Indians,46,2,RG Sharma,Rajiv Gandhi Stadium,2012,True
+286,2012,Delhi,2012-04-08,Rajasthan Royals,Delhi Capitals,Rajasthan Royals,bat,Rajasthan Royals,7,4,AB de Villiers,Arun Jaitley Stadium,2012,True
+287,2012,Chennai,2012-04-14,Delhi Capitals,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,Delhi Capitals,77,3,DJ Bravo,MA Chidambaram Stadium,2012,False
+288,2012,Chandigarh,2012-04-02,Mumbai Indians,Chennai Super Kings,Chennai Super Kings,bat,Mumbai Indians,44,2,RG Sharma,PCA Stadium,2012,False
+289,2012,Delhi,2012-04-24,Punjab Kings,Kolkata Knight Riders,Kolkata Knight Riders,field,Kolkata Knight Riders,30,1,SL Malinga,Arun Jaitley Stadium,2012,True
+290,2012,Mumbai,2012-04-09,Royal Challengers Bangalore,Delhi Capitals,Royal Challengers Bangalore,bat,Royal Challengers Bangalore,29,4,SK Raina,Wankhede Stadium,2012,True
+291,2012,Jaipur,2012-04-10,Sunrisers Hyderabad,Chennai Super Kings,Sunrisers Hyderabad,bat,Sunrisers Hyderabad,9,3,YS Chahal,Sawai Mansingh Stadium,2012,True
+292,2012,Chandigarh,2012-04-15,Mumbai Indians,Kolkata Knight Riders,Kolkata Knight Riders,field,Mumbai Indians,21,3,SK Raina,PCA Stadium,2012,False
+293,2012,Chennai,2012-04-11,Mumbai Indians,Sunrisers Hyderabad,Sunrisers Hyderabad,field,Sunrisers Hyderabad,75,0,SL Malinga,MA Chidambaram Stadium,2012,True
+294,2012,Mumbai,2012-04-23,Royal Challengers Bangalore,Kolkata Knight Riders,Kolkata Knight Riders,field,Kolkata Knight Riders,49,7,V Kohli,Wankhede Stadium,2012,True
+295,2012,Kolkata,2012-04-19,Kolkata Knight Riders,Chennai Super Kings,Kolkata Knight Riders,bat,Kolkata Knight Riders,8,1,AB de Villiers,Eden Gardens,2012,True
+296,2012,Bangalore,2012-04-19,Sunrisers Hyderabad,Rajasthan Royals,Rajasthan Royals,field,Rajasthan Royals,36,0,MS Dhoni,M Chinnaswamy Stadium,2012,True
+297,2012,Jaipur,2012-04-23,Punjab Kings,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,Sunrisers Hyderabad,20,4,V Kohli,Sawai Mansingh Stadium,2012,True
+298,2012,Bangalore,2012-04-19,Chennai Super Kings,Delhi Capitals,Delhi Capitals,bat,Chennai Super Kings,11,4,MS Dhoni,M Chinnaswamy Stadium,2012,False
+299,2012,Chandigarh,2012-04-14,Chennai Super Kings,Kolkata Knight Riders,Chennai Super Kings,field,Kolkata Knight Riders,70,8,SK Raina,PCA Stadium,2012,False
+300,2012,Kolkata,2012-04-22,Mumbai Indians,Sunrisers Hyderabad,Mumbai Indians,bat,Sunrisers Hyderabad,55,5,V Kohli,Eden Gardens,2012,False
+301,2012,Chennai,2012-04-03,Kolkata Knight Riders,Punjab Kings,Punjab Kings,bat,Punjab Kings,27,5,AB de Villiers,MA Chidambaram Stadium,2012,True
+302,2012,Mumbai,2012-04-17,Kolkata Knight Riders,Chennai Super Kings,Kolkata Knight Riders,bat,Kolkata Knight Riders,53,9,SK Raina,Wankhede Stadium,2012,True
+303,2012,Hyderabad,2012-04-17,Punjab Kings,Kolkata Knight Riders,Kolkata Knight Riders,field,Kolkata Knight Riders,13,9,RG Sharma,Rajiv Gandhi Stadium,2012,True
+304,2012,Mumbai,2012-04-04,Delhi Capitals,Rajasthan Royals,Rajasthan Royals,bat,Delhi Capitals,59,9,DJ Bravo,Wankhede Stadium,2012,False
+305,2012,Chennai,2012-04-27,Delhi Capitals,Kolkata Knight Riders,Delhi Capitals,field,Delhi Capitals,46,8,MS Dhoni,MA Chidambaram Stadium,2012,True
+306,2012,Hyderabad,2012-04-12,Royal Challengers Bangalore,Chennai Super Kings,Royal Challengers Bangalore,field,Royal Challengers Bangalore,15,4,AB de Villiers,Rajiv Gandhi Stadium,2012,True
+307,2012,Chandigarh,2012-04-08,Sunrisers Hyderabad,Chennai Super Kings,Sunrisers Hyderabad,bat,Sunrisers Hyderabad,44,5,RG Sharma,PCA Stadium,2012,True
+308,2012,Bangalore,2012-04-23,Punjab Kings,Rajasthan Royals,Rajasthan Royals,bat,Punjab Kings,43,9,AB de Villiers,M Chinnaswamy Stadium,2012,False
+309,2012,Mumbai,2012-04-17,Sunrisers Hyderabad,Rajasthan Royals,Rajasthan Royals,field,Rajasthan Royals,58,9,AB de Villiers,Wankhede Stadium,2012,True
+310,2012,Delhi,2012-04-21,Kolkata Knight Riders,Royal Challengers Bangalore,Kolkata Knight Riders,bat,Kolkata Knight Riders,71,7,AB de Villiers,Arun Jaitley Stadium,2012,True
+311,2012,Chandigarh,2012-04-22,Chennai Super Kings,Sunrisers Hyderabad,Chennai Super Kings,field,Sunrisers Hyderabad,59,8,SL Malinga,PCA Stadium,2012,False
+312,2012,Mumbai,2012-04-11,Kolkata Knight Riders,Royal Challengers Bangalore,Kolkata Knight Riders,field,Royal Challengers Bangalore,53,0,MS Dhoni,Wankhede Stadium,2012,False
+313,2012,Hyderabad,2012-04-22,Rajasthan Royals,Royal Challengers Bangalore,Rajasthan Royals,field,Royal Challengers Bangalore,61,1,DJ Bravo,Rajiv Gandhi Stadium,2012,False
+314,2012,Kolkata,2012-04-12,Rajasthan Royals,Mumbai Indians,Mumbai Indians,field,Rajasthan Royals,32,0,YS Chahal,Eden Gardens,2012,False
+315,2012,Bangalore,2012-04-16,Royal Challengers Bangalore,Mumbai Indians,Mumbai Indians,field,Royal Challengers Bangalore,55,9,DJ Bravo,M Chinnaswamy Stadium,2012,False
+316,2013,Chennai,2013-04-06,Rajasthan Royals,Sunrisers Hyderabad,Sunrisers Hyderabad,field,Sunrisers Hyderabad,3,2,SK Raina,MA Chidambaram Stadium,2013,True
+317,2013,Jaipur,2013-04-08,Sunrisers Hyderabad,Rajasthan Royals,Rajasthan Royals,field,Rajasthan Royals,12,9,YS Chahal,Sawai Mansingh Stadium,2013,True
+318,2013,Chennai,2013-04-22,Chennai Super Kings,Delhi Capitals,Chennai Super Kings,field,Delhi Capitals,43,8,SK Raina,MA Chidambaram Stadium,2013,False
+319,2013,Chennai,2013-04-28,Kolkata Knight Riders,Mumbai Indians,Kolkata Knight Riders,bat,Mumbai Indians,65,6,YS Chahal,MA Chidambaram Stadium,2013,False
+320,2013,Delhi,2013-04-10,Chennai Super Kings,Royal Challengers Bangalore,Chennai Super Kings,field,Chennai Super Kings,8,5,YS Chahal,Arun Jaitley Stadium,2013,True
+321,2013,Bangalore,2013-04-20,Sunrisers Hyderabad,Delhi Capitals,Sunrisers Hyderabad,bat,Sunrisers Hyderabad,34,2,V Kohli,M Chinnaswamy Stadium,2013,True
+322,2013,Kolkata,2013-04-18,Punjab Kings,Royal Challengers Bangalore,Punjab Kings,field,Punjab Kings,67,0,MS Dhoni,Eden Gardens,2013,True
+323,2013,Mumbai,2013-04-05,Punjab Kings,Sunrisers Hyderabad,Punjab Kings,bat,Punjab Kings,64,0,DJ Bravo,Wankhede Stadium,2013,True
+324,2013,Delhi,2013-04-03,Kolkata Knight Riders,Punjab Kings,Kolkata Knight Riders,field,Kolkata Knight Riders,75,9,RG Sharma,Arun Jaitley Stadium,2013,True
+325,2013,Chennai,2013-04-20,Rajasthan Royals,Punjab Kings,Punjab Kings,field,Rajasthan Royals,14,1,AB de Villiers,MA Chidambaram Stadium,2013,False
+326,2013,Kolkata,2013-04-04,Sunrisers Hyderabad,Chennai Super Kings,Chennai Super Kings,field,Sunrisers Hyderabad,14,2,SK Raina,Eden Gardens,2013,False
+327,2013,Bangalore,2013-04-03,Sunrisers Hyderabad,Punjab Kings,Punjab Kings,field,Punjab Kings,33,8,V Kohli,M Chinnaswamy Stadium,2013,True
+328,2013,Mumbai,2013-04-29,Sunrisers Hyderabad,Chennai Super Kings,Sunrisers Hyderabad,field,Sunrisers Hyderabad,59,5,DJ Bravo,Wankhede Stadium,2013,True
+329,2013,Bangalore,2013-04-28,Royal Challengers Bangalore,Sunrisers Hyderabad,Royal Challengers Bangalore,field,Royal Challengers Bangalore,75,5,RG Sharma,M Chinnaswamy Stadium,2013,True
+330,2013,Delhi,2013-04-25,Punjab Kings,Chennai Super Kings,Chennai Super Kings,field,Chennai Super Kings,26,2,DJ Bravo,Arun Jaitley Stadium,2013,True
+331,2013,Mumbai,2013-04-16,Delhi Capitals,Punjab Kings,Punjab Kings,bat,Punjab Kings,58,6,SL Malinga,Wankhede Stadium,2013,True
+332,2013,Chennai,2013-04-22,Royal Challengers Bangalore,Mumbai Indians,Royal Challengers Bangalore,bat,Mumbai Indians,16,3,YS Chahal,MA Chidambaram Stadium,2013,False
+333,2013,Mumbai,2013-04-19,Delhi Capitals,Chennai Super Kings,Delhi Capitals,bat,Delhi Capitals,35,0,V Kohli,Wankhede Stadium,2013,True
+334,2013,Mumbai,2013-04-17,Delhi Capitals,Punjab Kings,Delhi Capitals,bat,Punjab Kings,33,8,SK Raina,Wankhede Stadium,2013,False
+335,2013,Bangalore,2013-04-16,Chennai Super Kings,Kolkata Knight Riders,Chennai Super Kings,bat,Chennai Super Kings,46,6,YS Chahal,M Chinnaswamy Stadium,2013,True
+336,2013,Kolkata,2013-04-08,Royal Challengers Bangalore,Rajasthan Royals,Royal Challengers Bangalore,bat,Rajasthan Royals,77,9,V Kohli,Eden Gardens,2013,False
+337,2013,Mumbai,2013-04-17,Rajasthan Royals,Mumbai Indians,Rajasthan Royals,field,Rajasthan Royals,39,2,SK Raina,Wankhede Stadium,2013,True
+338,2013,Kolkata,2013-04-11,Sunrisers Hyderabad,Punjab Kings,Sunrisers Hyderabad,field,Punjab Kings,73,8,AB de Villiers,Eden Gardens,2013,False
+339,2013,Jaipur,2013-04-14,Kolkata Knight Riders,Mumbai Indians,Kolkata Knight Riders,bat,Mumbai Indians,55,6,RG Sharma,Sawai Mansingh Stadium,2013,False
+340,2013,Kolkata,2013-04-05,Royal Challengers Bangalore,Delhi Capitals,Delhi Capitals,field,Royal Challengers Bangalore,26,0,DJ Bravo,Eden Gardens,2013,False
+341,2013,Hyderabad,2013-04-18,Kolkata Knight Riders,Rajasthan Royals,Rajasthan Royals,bat,Kolkata Knight Riders,18,5,SK Raina,Rajiv Gandhi Stadium,2013,False
+342,2013,Jaipur,2013-04-14,Punjab Kings,Rajasthan Royals,Rajasthan Royals,bat,Punjab Kings,18,5,SK Raina,Sawai Mansingh Stadium,2013,False
+343,2013,Hyderabad,2013-04-29,Rajasthan Royals,Mumbai Indians,Rajasthan Royals,field,Mumbai Indians,73,0,MS Dhoni,Rajiv Gandhi Stadium,2013,False
+344,2013,Mumbai,2013-04-17,Punjab Kings,Kolkata Knight Riders,Kolkata Knight Riders,field,Kolkata Knight Riders,48,6,RG Sharma,Wankhede Stadium,2013,True
+345,2013,Hyderabad,2013-04-26,Delhi Capitals,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Royal Challengers Bangalore,42,6,SL Malinga,Rajiv Gandhi Stadium,2013,True
+346,2013,Bangalore,2013-04-03,Rajasthan Royals,Chennai Super Kings,Chennai Super Kings,field,Rajasthan Royals,65,4,MS Dhoni,M Chinnaswamy Stadium,2013,False
+347,2013,Mumbai,2013-04-27,Royal Challengers Bangalore,Delhi Capitals,Delhi Capitals,field,Delhi Capitals,58,1,SK Raina,Wankhede Stadium,2013,True
+348,2013,Kolkata,2013-04-16,Sunrisers Hyderabad,Punjab Kings,Sunrisers Hyderabad,bat,Punjab Kings,20,7,DJ Bravo,Eden Gardens,2013,False
+349,2013,Mumbai,2013-04-09,Rajasthan Royals,Kolkata Knight Riders,Rajasthan Royals,field,Rajasthan Royals,35,2,V Kohli,Wankhede Stadium,2013,True
+350,2013,Hyderabad,2013-04-17,Sunrisers Hyderabad,Kolkata Knight Riders,Kolkata Knight Riders,field,Kolkata Knight Riders,73,1,RG Sharma,Rajiv Gandhi Stadium,2013,True
+351,2013,Jaipur,2013-04-04,Rajasthan Royals,Delhi Capitals,Rajasthan Royals,field,Rajasthan Royals,72,9,RG Sharma,Sawai Mansingh Stadium,2013,True
+352,2013,Chandigarh,2013-04-07,Delhi Capitals,Chennai Super Kings,Chennai Super Kings,field,Delhi Capitals,22,3,SL Malinga,PCA Stadium,2013,False
+353,2013,Kolkata,2013-04-29,Royal Challengers Bangalore,Kolkata Knight Riders,Kolkata Knight Riders,field,Kolkata Knight Riders,49,2,DJ Bravo,Eden Gardens,2013,True
+354,2013,Kolkata,2013-04-04,Rajasthan Royals,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Rajasthan Royals,58,7,DJ Bravo,Eden Gardens,2013,False
+355,2013,Chennai,2013-04-17,Delhi Capitals,Rajasthan Royals,Rajasthan Royals,bat,Rajasthan Royals,72,5,RG Sharma,MA Chidambaram Stadium,2013,True
+356,2013,Chandigarh,2013-04-27,Kolkata Knight Riders,Chennai Super Kings,Kolkata Knight Riders,bat,Chennai Super Kings,1,9,RG Sharma,PCA Stadium,2013,False
+357,2013,Bangalore,2013-04-18,Mumbai Indians,Punjab Kings,Mumbai Indians,bat,Mumbai Indians,62,5,YS Chahal,M Chinnaswamy Stadium,2013,True
+358,2013,Hyderabad,2013-04-24,Sunrisers Hyderabad,Punjab Kings,Sunrisers Hyderabad,bat,Sunrisers Hyderabad,67,0,SL Malinga,Rajiv Gandhi Stadium,2013,True
+359,2013,Delhi,2013-04-05,Punjab Kings,Delhi Capitals,Delhi Capitals,bat,Delhi Capitals,73,4,MS Dhoni,Arun Jaitley Stadium,2013,True
+360,2013,Bangalore,2013-04-28,Mumbai Indians,Chennai Super Kings,Mumbai Indians,bat,Chennai Super Kings,26,7,MS Dhoni,M Chinnaswamy Stadium,2013,False
+361,2013,Jaipur,2013-04-14,Punjab Kings,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,Punjab Kings,31,6,YS Chahal,Sawai Mansingh Stadium,2013,False
+362,2013,Mumbai,2013-04-21,Rajasthan Royals,Kolkata Knight Riders,Rajasthan Royals,field,Rajasthan Royals,60,8,DJ Bravo,Wankhede Stadium,2013,True
+363,2013,Jaipur,2013-04-16,Sunrisers Hyderabad,Royal Challengers Bangalore,Sunrisers Hyderabad,bat,Royal Challengers Bangalore,66,8,SL Malinga,Sawai Mansingh Stadium,2013,False
+364,2013,Chandigarh,2013-04-23,Royal Challengers Bangalore,Chennai Super Kings,Chennai Super Kings,field,Royal Challengers Bangalore,44,0,SL Malinga,PCA Stadium,2013,False
+365,2013,Hyderabad,2013-04-17,Mumbai Indians,Kolkata Knight Riders,Kolkata Knight Riders,field,Mumbai Indians,31,9,RG Sharma,Rajiv Gandhi Stadium,2013,False
+366,2013,Hyderabad,2013-04-07,Delhi Capitals,Mumbai Indians,Mumbai Indians,field,Delhi Capitals,46,5,SL Malinga,Rajiv Gandhi Stadium,2013,False
+367,2013,Hyderabad,2013-04-01,Chennai Super Kings,Mumbai Indians,Chennai Super Kings,bat,Chennai Super Kings,18,2,MS Dhoni,Rajiv Gandhi Stadium,2013,True
+368,2013,Mumbai,2013-04-02,Royal Challengers Bangalore,Kolkata Knight Riders,Royal Challengers Bangalore,bat,Kolkata Knight Riders,47,0,SK Raina,Wankhede Stadium,2013,False
+369,2013,Kolkata,2013-04-07,Sunrisers Hyderabad,Royal Challengers Bangalore,Sunrisers Hyderabad,field,Sunrisers Hyderabad,57,0,SL Malinga,Eden Gardens,2013,True
+370,2013,Delhi,2013-04-21,Chennai Super Kings,Royal Challengers Bangalore,Chennai Super Kings,bat,Chennai Super Kings,31,9,AB de Villiers,Arun Jaitley Stadium,2013,True
+371,2013,Mumbai,2013-04-19,Chennai Super Kings,Kolkata Knight Riders,Chennai Super Kings,field,Kolkata Knight Riders,50,5,V Kohli,Wankhede Stadium,2013,False
+372,2013,Kolkata,2013-04-21,Royal Challengers Bangalore,Mumbai Indians,Royal Challengers Bangalore,bat,Royal Challengers Bangalore,45,8,YS Chahal,Eden Gardens,2013,True
+373,2013,Bangalore,2013-04-25,Delhi Capitals,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,Sunrisers Hyderabad,48,1,MS Dhoni,M Chinnaswamy Stadium,2013,True
+374,2013,Kolkata,2013-04-03,Chennai Super Kings,Kolkata Knight Riders,Kolkata Knight Riders,bat,Chennai Super Kings,53,7,RG Sharma,Eden Gardens,2013,False
+375,2013,Kolkata,2013-04-11,Mumbai Indians,Chennai Super Kings,Mumbai Indians,bat,Chennai Super Kings,1,0,V Kohli,Eden Gardens,2013,False
+376,2013,Mumbai,2013-04-26,Sunrisers Hyderabad,Delhi Capitals,Sunrisers Hyderabad,field,Delhi Capitals,57,4,YS Chahal,Wankhede Stadium,2013,False
+377,2013,Delhi,2013-04-27,Rajasthan Royals,Punjab Kings,Rajasthan Royals,field,Punjab Kings,70,8,SL Malinga,Arun Jaitley Stadium,2013,False
+378,2013,Chennai,2013-04-04,Rajasthan Royals,Punjab Kings,Rajasthan Royals,bat,Punjab Kings,61,9,AB de Villiers,MA Chidambaram Stadium,2013,False
+379,2013,Chennai,2013-04-12,Royal Challengers Bangalore,Mumbai Indians,Mumbai Indians,bat,Royal Challengers Bangalore,9,0,MS Dhoni,MA Chidambaram Stadium,2013,False
+380,2013,Chandigarh,2013-04-06,Mumbai Indians,Sunrisers Hyderabad,Sunrisers Hyderabad,field,Mumbai Indians,66,5,RG Sharma,PCA Stadium,2013,False
+381,2013,Bangalore,2013-04-07,Kolkata Knight Riders,Chennai Super Kings,Chennai Super Kings,bat,Kolkata Knight Riders,21,9,SL Malinga,M Chinnaswamy Stadium,2013,False
+382,2013,Chandigarh,2013-04-01,Kolkata Knight Riders,Punjab Kings,Punjab Kings,bat,Punjab Kings,36,5,DJ Bravo,PCA Stadium,2013,True
+383,2014,Chandigarh,2014-04-08,Kolkata Knight Riders,Mumbai Indians,Mumbai Indians,field,Kolkata Knight Riders,28,6,YS Chahal,PCA Stadium,2014,False
+384,2014,Hyderabad,2014-04-16,Punjab Kings,Mumbai Indians,Mumbai Indians,bat,Mumbai Indians,26,3,AB de Villiers,Rajiv Gandhi Stadium,2014,True
+385,2014,Jaipur,2014-04-16,Royal Challengers Bangalore,Mumbai Indians,Royal Challengers Bangalore,bat,Royal Challengers Bangalore,12,0,RG Sharma,Sawai Mansingh Stadium,2014,True
+386,2014,Chandigarh,2014-04-21,Punjab Kings,Mumbai Indians,Mumbai Indians,bat,Mumbai Indians,34,5,DJ Bravo,PCA Stadium,2014,True
+387,2014,Kolkata,2014-04-03,Punjab Kings,Delhi Capitals,Delhi Capitals,bat,Delhi Capitals,79,4,SK Raina,Eden Gardens,2014,True
+388,2014,Chennai,2014-04-10,Rajasthan Royals,Sunrisers Hyderabad,Rajasthan Royals,bat,Rajasthan Royals,60,8,AB de Villiers,MA Chidambaram Stadium,2014,True
+389,2014,Delhi,2014-04-12,Delhi Capitals,Royal Challengers Bangalore,Delhi Capitals,bat,Delhi Capitals,49,3,DJ Bravo,Arun Jaitley Stadium,2014,True
+390,2014,Kolkata,2014-04-23,Delhi Capitals,Sunrisers Hyderabad,Delhi Capitals,bat,Sunrisers Hyderabad,53,1,YS Chahal,Eden Gardens,2014,False
+391,2014,Mumbai,2014-04-22,Chennai Super Kings,Sunrisers Hyderabad,Chennai Super Kings,bat,Chennai Super Kings,73,5,RG Sharma,Wankhede Stadium,2014,True
+392,2014,Delhi,2014-04-14,Delhi Capitals,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,Delhi Capitals,13,1,AB de Villiers,Arun Jaitley Stadium,2014,False
+393,2014,Bangalore,2014-04-24,Rajasthan Royals,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Rajasthan Royals,12,1,SK Raina,M Chinnaswamy Stadium,2014,False
+394,2014,Kolkata,2014-04-22,Kolkata Knight Riders,Punjab Kings,Punjab Kings,field,Punjab Kings,19,7,SK Raina,Eden Gardens,2014,True
+395,2014,Jaipur,2014-04-16,Delhi Capitals,Rajasthan Royals,Rajasthan Royals,field,Delhi Capitals,44,7,YS Chahal,Sawai Mansingh Stadium,2014,False
+396,2014,Jaipur,2014-04-25,Royal Challengers Bangalore,Chennai Super Kings,Royal Challengers Bangalore,bat,Royal Challengers Bangalore,7,4,DJ Bravo,Sawai Mansingh Stadium,2014,True
+397,2014,Delhi,2014-04-19,Chennai Super Kings,Punjab Kings,Punjab Kings,field,Punjab Kings,10,1,MS Dhoni,Arun Jaitley Stadium,2014,True
+398,2014,Bangalore,2014-04-15,Mumbai Indians,Punjab Kings,Punjab Kings,field,Punjab Kings,2,4,DJ Bravo,M Chinnaswamy Stadium,2014,True
+399,2014,Delhi,2014-04-13,Sunrisers Hyderabad,Punjab Kings,Punjab Kings,bat,Punjab Kings,35,4,MS Dhoni,Arun Jaitley Stadium,2014,True
+400,2014,Hyderabad,2014-04-05,Delhi Capitals,Mumbai Indians,Mumbai Indians,field,Mumbai Indians,63,5,MS Dhoni,Rajiv Gandhi Stadium,2014,True
+401,2014,Jaipur,2014-04-10,Rajasthan Royals,Mumbai Indians,Rajasthan Royals,bat,Rajasthan Royals,56,6,MS Dhoni,Sawai Mansingh Stadium,2014,True
+402,2014,Jaipur,2014-04-10,Kolkata Knight Riders,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Kolkata Knight Riders,14,6,SL Malinga,Sawai Mansingh Stadium,2014,False
+403,2014,Mumbai,2014-04-12,Punjab Kings,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,Sunrisers Hyderabad,43,5,RG Sharma,Wankhede Stadium,2014,True
+404,2014,Kolkata,2014-04-25,Sunrisers Hyderabad,Delhi Capitals,Sunrisers Hyderabad,bat,Delhi Capitals,61,7,SK Raina,Eden Gardens,2014,False
+405,2014,Hyderabad,2014-04-22,Royal Challengers Bangalore,Sunrisers Hyderabad,Royal Challengers Bangalore,field,Sunrisers Hyderabad,3,6,YS Chahal,Rajiv Gandhi Stadium,2014,False
+406,2014,Hyderabad,2014-04-02,Sunrisers Hyderabad,Rajasthan Royals,Rajasthan Royals,bat,Sunrisers Hyderabad,79,5,YS Chahal,Rajiv Gandhi Stadium,2014,False
+407,2014,Chandigarh,2014-04-27,Punjab Kings,Kolkata Knight Riders,Punjab Kings,field,Punjab Kings,75,0,RG Sharma,PCA Stadium,2014,True
+408,2014,Chennai,2014-04-20,Chennai Super Kings,Sunrisers Hyderabad,Chennai Super Kings,field,Chennai Super Kings,21,3,SK Raina,MA Chidambaram Stadium,2014,True
+409,2014,Mumbai,2014-04-15,Punjab Kings,Kolkata Knight Riders,Kolkata Knight Riders,field,Punjab Kings,76,0,YS Chahal,Wankhede Stadium,2014,False
+410,2014,Jaipur,2014-04-27,Mumbai Indians,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,Royal Challengers Bangalore,12,6,SK Raina,Sawai Mansingh Stadium,2014,True
+411,2014,Mumbai,2014-04-07,Sunrisers Hyderabad,Chennai Super Kings,Chennai Super Kings,field,Sunrisers Hyderabad,12,1,SK Raina,Wankhede Stadium,2014,False
+412,2014,Mumbai,2014-04-08,Royal Challengers Bangalore,Rajasthan Royals,Royal Challengers Bangalore,field,Royal Challengers Bangalore,14,8,AB de Villiers,Wankhede Stadium,2014,True
+413,2014,Jaipur,2014-04-01,Sunrisers Hyderabad,Kolkata Knight Riders,Kolkata Knight Riders,bat,Kolkata Knight Riders,43,2,RG Sharma,Sawai Mansingh Stadium,2014,True
+414,2014,Kolkata,2014-04-12,Kolkata Knight Riders,Sunrisers Hyderabad,Kolkata Knight Riders,field,Sunrisers Hyderabad,64,7,MS Dhoni,Eden Gardens,2014,False
+415,2014,Delhi,2014-04-21,Chennai Super Kings,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Chennai Super Kings,39,6,YS Chahal,Arun Jaitley Stadium,2014,False
+416,2014,Kolkata,2014-04-19,Royal Challengers Bangalore,Rajasthan Royals,Rajasthan Royals,bat,Royal Challengers Bangalore,10,7,V Kohli,Eden Gardens,2014,False
+417,2014,Hyderabad,2014-04-28,Sunrisers Hyderabad,Mumbai Indians,Mumbai Indians,bat,Mumbai Indians,65,5,SL Malinga,Rajiv Gandhi Stadium,2014,True
+418,2014,Delhi,2014-04-20,Rajasthan Royals,Mumbai Indians,Rajasthan Royals,field,Mumbai Indians,57,0,V Kohli,Arun Jaitley Stadium,2014,False
+419,2014,Bangalore,2014-04-01,Mumbai Indians,Sunrisers Hyderabad,Sunrisers Hyderabad,field,Mumbai Indians,41,1,YS Chahal,M Chinnaswamy Stadium,2014,False
+420,2014,Chandigarh,2014-04-24,Rajasthan Royals,Kolkata Knight Riders,Rajasthan Royals,bat,Rajasthan Royals,75,7,SL Malinga,PCA Stadium,2014,True
+421,2014,Mumbai,2014-04-26,Punjab Kings,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Royal Challengers Bangalore,19,7,MS Dhoni,Wankhede Stadium,2014,True
+422,2014,Bangalore,2014-04-09,Mumbai Indians,Royal Challengers Bangalore,Mumbai Indians,bat,Mumbai Indians,52,9,SL Malinga,M Chinnaswamy Stadium,2014,True
+423,2014,Chandigarh,2014-04-01,Mumbai Indians,Sunrisers Hyderabad,Mumbai Indians,field,Mumbai Indians,65,2,MS Dhoni,PCA Stadium,2014,True
+424,2014,Bangalore,2014-04-06,Kolkata Knight Riders,Punjab Kings,Punjab Kings,bat,Kolkata Knight Riders,14,9,MS Dhoni,M Chinnaswamy Stadium,2014,False
+425,2014,Kolkata,2014-04-16,Kolkata Knight Riders,Chennai Super Kings,Kolkata Knight Riders,field,Kolkata Knight Riders,46,6,AB de Villiers,Eden Gardens,2014,True
+426,2014,Chandigarh,2014-04-18,Mumbai Indians,Sunrisers Hyderabad,Mumbai Indians,field,Mumbai Indians,9,8,AB de Villiers,PCA Stadium,2014,True
+427,2014,Delhi,2014-04-24,Sunrisers Hyderabad,Chennai Super Kings,Sunrisers Hyderabad,bat,Sunrisers Hyderabad,58,5,SK Raina,Arun Jaitley Stadium,2014,True
+428,2014,Bangalore,2014-04-07,Royal Challengers Bangalore,Punjab Kings,Royal Challengers Bangalore,field,Punjab Kings,76,7,SL Malinga,M Chinnaswamy Stadium,2014,False
+429,2014,Delhi,2014-04-24,Kolkata Knight Riders,Mumbai Indians,Kolkata Knight Riders,bat,Mumbai Indians,33,6,SL Malinga,Arun Jaitley Stadium,2014,False
+430,2014,Mumbai,2014-04-25,Delhi Capitals,Sunrisers Hyderabad,Delhi Capitals,bat,Delhi Capitals,62,9,DJ Bravo,Wankhede Stadium,2014,True
+431,2014,Chennai,2014-04-13,Rajasthan Royals,Royal Challengers Bangalore,Rajasthan Royals,bat,Royal Challengers Bangalore,16,5,V Kohli,MA Chidambaram Stadium,2014,False
+432,2014,Hyderabad,2014-04-29,Rajasthan Royals,Mumbai Indians,Mumbai Indians,bat,Rajasthan Royals,26,0,SL Malinga,Rajiv Gandhi Stadium,2014,False
+433,2014,Chennai,2014-04-15,Rajasthan Royals,Mumbai Indians,Rajasthan Royals,bat,Mumbai Indians,4,9,AB de Villiers,MA Chidambaram Stadium,2014,False
+434,2014,Jaipur,2014-04-12,Royal Challengers Bangalore,Rajasthan Royals,Rajasthan Royals,field,Royal Challengers Bangalore,14,2,SL Malinga,Sawai Mansingh Stadium,2014,False
+435,2014,Chandigarh,2014-04-26,Chennai Super Kings,Sunrisers Hyderabad,Sunrisers Hyderabad,field,Chennai Super Kings,47,7,YS Chahal,PCA Stadium,2014,False
+436,2014,Hyderabad,2014-04-26,Royal Challengers Bangalore,Rajasthan Royals,Rajasthan Royals,field,Royal Challengers Bangalore,13,4,YS Chahal,Rajiv Gandhi Stadium,2014,False
+437,2014,Bangalore,2014-04-13,Mumbai Indians,Chennai Super Kings,Chennai Super Kings,field,Chennai Super Kings,27,1,SL Malinga,M Chinnaswamy Stadium,2014,True
+438,2014,Bangalore,2014-04-19,Royal Challengers Bangalore,Chennai Super Kings,Chennai Super Kings,bat,Chennai Super Kings,56,2,DJ Bravo,M Chinnaswamy Stadium,2014,True
+439,2014,Kolkata,2014-04-13,Delhi Capitals,Kolkata Knight Riders,Delhi Capitals,field,Kolkata Knight Riders,22,4,DJ Bravo,Eden Gardens,2014,False
+440,2014,Chennai,2014-04-15,Rajasthan Royals,Kolkata Knight Riders,Kolkata Knight Riders,field,Kolkata Knight Riders,39,9,YS Chahal,MA Chidambaram Stadium,2014,True
+441,2015,Chandigarh,2015-04-04,Mumbai Indians,Rajasthan Royals,Mumbai Indians,bat,Mumbai Indians,62,3,V Kohli,PCA Stadium,2015,True
+442,2015,Kolkata,2015-04-13,Sunrisers Hyderabad,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Sunrisers Hyderabad,2,8,AB de Villiers,Eden Gardens,2015,False
+443,2015,Chennai,2015-04-19,Punjab Kings,Kolkata Knight Riders,Punjab Kings,bat,Punjab Kings,46,4,SL Malinga,MA Chidambaram Stadium,2015,True
+444,2015,Mumbai,2015-04-10,Kolkata Knight Riders,Delhi Capitals,Delhi Capitals,field,Kolkata Knight Riders,77,9,V Kohli,Wankhede Stadium,2015,False
+445,2015,Chennai,2015-04-03,Kolkata Knight Riders,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Royal Challengers Bangalore,74,4,SK Raina,MA Chidambaram Stadium,2015,True
+446,2015,Kolkata,2015-04-16,Kolkata Knight Riders,Rajasthan Royals,Rajasthan Royals,field,Kolkata Knight Riders,17,2,SK Raina,Eden Gardens,2015,False
+447,2015,Bangalore,2015-04-28,Rajasthan Royals,Delhi Capitals,Rajasthan Royals,field,Delhi Capitals,76,3,SL Malinga,M Chinnaswamy Stadium,2015,False
+448,2015,Jaipur,2015-04-15,Punjab Kings,Mumbai Indians,Punjab Kings,field,Punjab Kings,45,7,AB de Villiers,Sawai Mansingh Stadium,2015,True
+449,2015,Delhi,2015-04-08,Chennai Super Kings,Punjab Kings,Chennai Super Kings,field,Punjab Kings,68,9,YS Chahal,Arun Jaitley Stadium,2015,False
+450,2015,Chennai,2015-04-07,Rajasthan Royals,Chennai Super Kings,Rajasthan Royals,field,Chennai Super Kings,51,4,SK Raina,MA Chidambaram Stadium,2015,False
+451,2015,Kolkata,2015-04-23,Delhi Capitals,Chennai Super Kings,Delhi Capitals,field,Delhi Capitals,28,3,V Kohli,Eden Gardens,2015,True
+452,2015,Delhi,2015-04-19,Kolkata Knight Riders,Mumbai Indians,Mumbai Indians,field,Mumbai Indians,33,5,SK Raina,Arun Jaitley Stadium,2015,True
+453,2015,Hyderabad,2015-04-20,Chennai Super Kings,Delhi Capitals,Chennai Super Kings,bat,Delhi Capitals,78,8,AB de Villiers,Rajiv Gandhi Stadium,2015,False
+454,2015,Chennai,2015-04-04,Rajasthan Royals,Delhi Capitals,Rajasthan Royals,bat,Delhi Capitals,43,1,SK Raina,MA Chidambaram Stadium,2015,False
+455,2015,Mumbai,2015-04-21,Rajasthan Royals,Delhi Capitals,Rajasthan Royals,field,Rajasthan Royals,60,2,SL Malinga,Wankhede Stadium,2015,True
+456,2015,Chandigarh,2015-04-16,Mumbai Indians,Sunrisers Hyderabad,Sunrisers Hyderabad,field,Mumbai Indians,15,6,SK Raina,PCA Stadium,2015,False
+457,2015,Chennai,2015-04-12,Royal Challengers Bangalore,Chennai Super Kings,Royal Challengers Bangalore,field,Royal Challengers Bangalore,74,0,SL Malinga,MA Chidambaram Stadium,2015,True
+458,2015,Kolkata,2015-04-11,Mumbai Indians,Punjab Kings,Mumbai Indians,field,Punjab Kings,66,2,MS Dhoni,Eden Gardens,2015,False
+459,2015,Hyderabad,2015-04-28,Royal Challengers Bangalore,Punjab Kings,Punjab Kings,field,Punjab Kings,24,9,AB de Villiers,Rajiv Gandhi Stadium,2015,True
+460,2015,Delhi,2015-04-22,Kolkata Knight Riders,Sunrisers Hyderabad,Kolkata Knight Riders,field,Sunrisers Hyderabad,56,3,MS Dhoni,Arun Jaitley Stadium,2015,False
+461,2015,Mumbai,2015-04-12,Rajasthan Royals,Sunrisers Hyderabad,Sunrisers Hyderabad,field,Sunrisers Hyderabad,72,9,YS Chahal,Wankhede Stadium,2015,True
+462,2015,Hyderabad,2015-04-27,Delhi Capitals,Kolkata Knight Riders,Kolkata Knight Riders,field,Kolkata Knight Riders,1,8,DJ Bravo,Rajiv Gandhi Stadium,2015,True
+463,2015,Hyderabad,2015-04-14,Punjab Kings,Kolkata Knight Riders,Kolkata Knight Riders,bat,Kolkata Knight Riders,17,7,DJ Bravo,Rajiv Gandhi Stadium,2015,True
+464,2015,Bangalore,2015-04-24,Delhi Capitals,Kolkata Knight Riders,Delhi Capitals,field,Delhi Capitals,32,3,AB de Villiers,M Chinnaswamy Stadium,2015,True
+465,2015,Kolkata,2015-04-14,Punjab Kings,Mumbai Indians,Mumbai Indians,bat,Mumbai Indians,77,5,AB de Villiers,Eden Gardens,2015,True
+466,2015,Mumbai,2015-04-22,Rajasthan Royals,Royal Challengers Bangalore,Rajasthan Royals,field,Rajasthan Royals,43,1,SK Raina,Wankhede Stadium,2015,True
+467,2015,Kolkata,2015-04-17,Sunrisers Hyderabad,Mumbai Indians,Sunrisers Hyderabad,bat,Sunrisers Hyderabad,53,6,YS Chahal,Eden Gardens,2015,True
+468,2015,Mumbai,2015-04-22,Chennai Super Kings,Rajasthan Royals,Chennai Super Kings,field,Chennai Super Kings,65,4,AB de Villiers,Wankhede Stadium,2015,True
+469,2015,Hyderabad,2015-04-24,Sunrisers Hyderabad,Chennai Super Kings,Sunrisers Hyderabad,bat,Sunrisers Hyderabad,74,5,MS Dhoni,Rajiv Gandhi Stadium,2015,True
+470,2015,Mumbai,2015-04-02,Sunrisers Hyderabad,Chennai Super Kings,Sunrisers Hyderabad,bat,Sunrisers Hyderabad,28,3,DJ Bravo,Wankhede Stadium,2015,True
+471,2015,Bangalore,2015-04-13,Chennai Super Kings,Rajasthan Royals,Chennai Super Kings,field,Rajasthan Royals,19,8,SL Malinga,M Chinnaswamy Stadium,2015,False
+472,2015,Bangalore,2015-04-25,Punjab Kings,Mumbai Indians,Punjab Kings,bat,Punjab Kings,51,4,SK Raina,M Chinnaswamy Stadium,2015,True
+473,2015,Jaipur,2015-04-11,Mumbai Indians,Punjab Kings,Punjab Kings,bat,Punjab Kings,76,8,AB de Villiers,Sawai Mansingh Stadium,2015,True
+474,2015,Chennai,2015-04-27,Chennai Super Kings,Mumbai Indians,Mumbai Indians,bat,Mumbai Indians,10,5,MS Dhoni,MA Chidambaram Stadium,2015,True
+475,2015,Chandigarh,2015-04-08,Rajasthan Royals,Delhi Capitals,Delhi Capitals,bat,Rajasthan Royals,58,3,DJ Bravo,PCA Stadium,2015,False
+476,2015,Bangalore,2015-04-11,Sunrisers Hyderabad,Chennai Super Kings,Chennai Super Kings,field,Chennai Super Kings,50,4,SK Raina,M Chinnaswamy Stadium,2015,True
+477,2015,Hyderabad,2015-04-04,Kolkata Knight Riders,Chennai Super Kings,Chennai Super Kings,bat,Chennai Super Kings,74,0,SL Malinga,Rajiv Gandhi Stadium,2015,True
+478,2015,Bangalore,2015-04-11,Delhi Capitals,Punjab Kings,Delhi Capitals,bat,Punjab Kings,56,9,V Kohli,M Chinnaswamy Stadium,2015,False
+479,2015,Mumbai,2015-04-03,Rajasthan Royals,Punjab Kings,Rajasthan Royals,field,Punjab Kings,79,3,SK Raina,Wankhede Stadium,2015,False
+480,2015,Chandigarh,2015-04-22,Punjab Kings,Royal Challengers Bangalore,Punjab Kings,bat,Punjab Kings,37,6,V Kohli,PCA Stadium,2015,True
+481,2015,Jaipur,2015-04-16,Royal Challengers Bangalore,Kolkata Knight Riders,Kolkata Knight Riders,field,Royal Challengers Bangalore,49,5,RG Sharma,Sawai Mansingh Stadium,2015,False
+482,2015,Hyderabad,2015-04-26,Delhi Capitals,Kolkata Knight Riders,Delhi Capitals,field,Delhi Capitals,3,0,SL Malinga,Rajiv Gandhi Stadium,2015,True
+483,2015,Bangalore,2015-04-27,Royal Challengers Bangalore,Rajasthan Royals,Royal Challengers Bangalore,field,Rajasthan Royals,42,8,MS Dhoni,M Chinnaswamy Stadium,2015,False
+484,2015,Mumbai,2015-04-07,Chennai Super Kings,Mumbai Indians,Chennai Super Kings,field,Chennai Super Kings,47,9,YS Chahal,Wankhede Stadium,2015,True
+485,2015,Jaipur,2015-04-07,Punjab Kings,Delhi Capitals,Delhi Capitals,field,Punjab Kings,0,9,MS Dhoni,Sawai Mansingh Stadium,2015,False
+486,2015,Hyderabad,2015-04-05,Kolkata Knight Riders,Mumbai Indians,Kolkata Knight Riders,field,Kolkata Knight Riders,29,8,MS Dhoni,Rajiv Gandhi Stadium,2015,True
+487,2015,Delhi,2015-04-12,Kolkata Knight Riders,Punjab Kings,Kolkata Knight Riders,bat,Punjab Kings,28,0,RG Sharma,Arun Jaitley Stadium,2015,False
+488,2015,Jaipur,2015-04-11,Rajasthan Royals,Punjab Kings,Punjab Kings,field,Rajasthan Royals,37,4,MS Dhoni,Sawai Mansingh Stadium,2015,False
+489,2015,Delhi,2015-04-24,Punjab Kings,Delhi Capitals,Delhi Capitals,bat,Delhi Capitals,21,1,AB de Villiers,Arun Jaitley Stadium,2015,True
+490,2015,Jaipur,2015-04-14,Punjab Kings,Royal Challengers Bangalore,Punjab Kings,bat,Royal Challengers Bangalore,38,2,SL Malinga,Sawai Mansingh Stadium,2015,False
+491,2015,Chandigarh,2015-04-27,Royal Challengers Bangalore,Kolkata Knight Riders,Royal Challengers Bangalore,field,Royal Challengers Bangalore,73,6,MS Dhoni,PCA Stadium,2015,True
+492,2015,Jaipur,2015-04-03,Chennai Super Kings,Mumbai Indians,Mumbai Indians,field,Chennai Super Kings,5,5,SK Raina,Sawai Mansingh Stadium,2015,False
+493,2015,Delhi,2015-04-08,Mumbai Indians,Punjab Kings,Mumbai Indians,bat,Mumbai Indians,15,2,YS Chahal,Arun Jaitley Stadium,2015,True
+494,2015,Chennai,2015-04-09,Chennai Super Kings,Kolkata Knight Riders,Chennai Super Kings,bat,Kolkata Knight Riders,21,7,V Kohli,MA Chidambaram Stadium,2015,False
+495,2015,Chennai,2015-04-12,Sunrisers Hyderabad,Rajasthan Royals,Rajasthan Royals,bat,Sunrisers Hyderabad,59,9,DJ Bravo,MA Chidambaram Stadium,2015,False
+496,2015,Kolkata,2015-04-25,Chennai Super Kings,Delhi Capitals,Delhi Capitals,bat,Chennai Super Kings,17,1,RG Sharma,Eden Gardens,2015,False
+497,2015,Chandigarh,2015-04-20,Sunrisers Hyderabad,Chennai Super Kings,Sunrisers Hyderabad,bat,Chennai Super Kings,67,8,MS Dhoni,PCA Stadium,2015,False
+498,2015,Jaipur,2015-04-18,Sunrisers Hyderabad,Rajasthan Royals,Rajasthan Royals,field,Rajasthan Royals,65,9,SL Malinga,Sawai Mansingh Stadium,2015,True
+499,2015,Kolkata,2015-04-07,Sunrisers Hyderabad,Mumbai Indians,Sunrisers Hyderabad,bat,Sunrisers Hyderabad,52,9,DJ Bravo,Eden Gardens,2015,True
+500,2015,Hyderabad,2015-04-23,Chennai Super Kings,Kolkata Knight Riders,Chennai Super Kings,bat,Chennai Super Kings,55,5,RG Sharma,Rajiv Gandhi Stadium,2015,True
+501,2015,Bangalore,2015-04-29,Punjab Kings,Mumbai Indians,Punjab Kings,field,Punjab Kings,48,4,MS Dhoni,M Chinnaswamy Stadium,2015,True
+502,2015,Bangalore,2015-04-16,Mumbai Indians,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Royal Challengers Bangalore,34,7,AB de Villiers,M Chinnaswamy Stadium,2015,True
+503,2015,Jaipur,2015-04-19,Royal Challengers Bangalore,Kolkata Knight Riders,Royal Challengers Bangalore,bat,Kolkata Knight Riders,63,6,RG Sharma,Sawai Mansingh Stadium,2015,False
+504,2015,Mumbai,2015-04-07,Royal Challengers Bangalore,Mumbai Indians,Royal Challengers Bangalore,bat,Royal Challengers Bangalore,22,1,YS Chahal,Wankhede Stadium,2015,True
+505,2016,Delhi,2016-04-25,Mumbai Indians,Delhi Capitals,Mumbai Indians,bat,Mumbai Indians,30,4,MS Dhoni,Arun Jaitley Stadium,2016,True
+506,2016,Bangalore,2016-04-09,Royal Challengers Bangalore,Chennai Super Kings,Royal Challengers Bangalore,field,Royal Challengers Bangalore,65,8,MS Dhoni,M Chinnaswamy Stadium,2016,True
+507,2016,Hyderabad,2016-04-02,Delhi Capitals,Punjab Kings,Punjab Kings,bat,Delhi Capitals,39,2,SL Malinga,Rajiv Gandhi Stadium,2016,False
+508,2016,Kolkata,2016-04-01,Punjab Kings,Royal Challengers Bangalore,Punjab Kings,field,Punjab Kings,24,0,AB de Villiers,Eden Gardens,2016,True
+509,2016,Mumbai,2016-04-16,Rajasthan Royals,Delhi Capitals,Rajasthan Royals,bat,Rajasthan Royals,53,2,V Kohli,Wankhede Stadium,2016,True
+510,2016,Delhi,2016-04-06,Delhi Capitals,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,Delhi Capitals,20,9,DJ Bravo,Arun Jaitley Stadium,2016,False
+511,2016,Chandigarh,2016-04-20,Sunrisers Hyderabad,Rajasthan Royals,Rajasthan Royals,field,Rajasthan Royals,72,3,SL Malinga,PCA Stadium,2016,True
+512,2016,Bangalore,2016-04-05,Kolkata Knight Riders,Royal Challengers Bangalore,Kolkata Knight Riders,bat,Kolkata Knight Riders,4,3,SL Malinga,M Chinnaswamy Stadium,2016,True
+513,2016,Mumbai,2016-04-08,Kolkata Knight Riders,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,Kolkata Knight Riders,66,8,DJ Bravo,Wankhede Stadium,2016,False
+514,2016,Bangalore,2016-04-05,Sunrisers Hyderabad,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Sunrisers Hyderabad,73,7,V Kohli,M Chinnaswamy Stadium,2016,False
+515,2016,Jaipur,2016-04-29,Mumbai Indians,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,Mumbai Indians,77,9,RG Sharma,Sawai Mansingh Stadium,2016,False
+516,2016,Delhi,2016-04-26,Punjab Kings,Sunrisers Hyderabad,Punjab Kings,field,Punjab Kings,69,2,MS Dhoni,Arun Jaitley Stadium,2016,True
+517,2016,Kolkata,2016-04-15,Rajasthan Royals,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,Sunrisers Hyderabad,61,7,V Kohli,Eden Gardens,2016,True
+518,2016,Hyderabad,2016-04-04,Chennai Super Kings,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,Chennai Super Kings,6,2,V Kohli,Rajiv Gandhi Stadium,2016,False
+519,2016,Chennai,2016-04-17,Punjab Kings,Delhi Capitals,Delhi Capitals,field,Punjab Kings,62,6,RG Sharma,MA Chidambaram Stadium,2016,False
+520,2016,Mumbai,2016-04-23,Kolkata Knight Riders,Delhi Capitals,Delhi Capitals,bat,Delhi Capitals,45,7,RG Sharma,Wankhede Stadium,2016,True
+521,2016,Kolkata,2016-04-26,Delhi Capitals,Mumbai Indians,Mumbai Indians,bat,Mumbai Indians,47,4,DJ Bravo,Eden Gardens,2016,True
+522,2016,Kolkata,2016-04-07,Mumbai Indians,Chennai Super Kings,Chennai Super Kings,field,Chennai Super Kings,8,0,SK Raina,Eden Gardens,2016,True
+523,2016,Kolkata,2016-04-01,Mumbai Indians,Chennai Super Kings,Mumbai Indians,field,Mumbai Indians,79,5,SL Malinga,Eden Gardens,2016,True
+524,2016,Bangalore,2016-04-05,Punjab Kings,Sunrisers Hyderabad,Punjab Kings,field,Punjab Kings,58,0,RG Sharma,M Chinnaswamy Stadium,2016,True
+525,2016,Chandigarh,2016-04-29,Rajasthan Royals,Mumbai Indians,Mumbai Indians,field,Rajasthan Royals,60,0,AB de Villiers,PCA Stadium,2016,False
+526,2016,Kolkata,2016-04-15,Mumbai Indians,Kolkata Knight Riders,Mumbai Indians,bat,Kolkata Knight Riders,49,3,SL Malinga,Eden Gardens,2016,False
+527,2016,Chandigarh,2016-04-20,Royal Challengers Bangalore,Sunrisers Hyderabad,Sunrisers Hyderabad,field,Royal Challengers Bangalore,12,0,MS Dhoni,PCA Stadium,2016,False
+528,2016,Jaipur,2016-04-29,Punjab Kings,Kolkata Knight Riders,Kolkata Knight Riders,bat,Punjab Kings,24,5,DJ Bravo,Sawai Mansingh Stadium,2016,False
+529,2016,Delhi,2016-04-20,Rajasthan Royals,Delhi Capitals,Rajasthan Royals,field,Delhi Capitals,60,4,DJ Bravo,Arun Jaitley Stadium,2016,False
+530,2016,Jaipur,2016-04-02,Rajasthan Royals,Punjab Kings,Rajasthan Royals,field,Punjab Kings,3,4,SL Malinga,Sawai Mansingh Stadium,2016,False
+531,2016,Chandigarh,2016-04-19,Punjab Kings,Royal Challengers Bangalore,Punjab Kings,field,Royal Challengers Bangalore,36,7,V Kohli,PCA Stadium,2016,False
+532,2016,Hyderabad,2016-04-02,Royal Challengers Bangalore,Punjab Kings,Punjab Kings,field,Punjab Kings,54,5,RG Sharma,Rajiv Gandhi Stadium,2016,True
+533,2016,Delhi,2016-04-18,Punjab Kings,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Royal Challengers Bangalore,26,0,AB de Villiers,Arun Jaitley Stadium,2016,True
+534,2016,Chennai,2016-04-24,Rajasthan Royals,Kolkata Knight Riders,Kolkata Knight Riders,bat,Kolkata Knight Riders,55,0,SK Raina,MA Chidambaram Stadium,2016,True
+535,2016,Mumbai,2016-04-15,Rajasthan Royals,Kolkata Knight Riders,Rajasthan Royals,bat,Kolkata Knight Riders,17,6,DJ Bravo,Wankhede Stadium,2016,False
+536,2016,Jaipur,2016-04-08,Royal Challengers Bangalore,Mumbai Indians,Mumbai Indians,field,Mumbai Indians,69,5,MS Dhoni,Sawai Mansingh Stadium,2016,True
+537,2016,Hyderabad,2016-04-09,Kolkata Knight Riders,Delhi Capitals,Kolkata Knight Riders,bat,Delhi Capitals,46,9,RG Sharma,Rajiv Gandhi Stadium,2016,False
+538,2016,Mumbai,2016-04-17,Mumbai Indians,Chennai Super Kings,Chennai Super Kings,bat,Chennai Super Kings,23,6,RG Sharma,Wankhede Stadium,2016,True
+539,2016,Bangalore,2016-04-29,Punjab Kings,Delhi Capitals,Punjab Kings,field,Punjab Kings,40,9,MS Dhoni,M Chinnaswamy Stadium,2016,True
+540,2016,Mumbai,2016-04-15,Royal Challengers Bangalore,Punjab Kings,Punjab Kings,field,Royal Challengers Bangalore,55,5,RG Sharma,Wankhede Stadium,2016,False
+541,2016,Bangalore,2016-04-21,Sunrisers Hyderabad,Delhi Capitals,Delhi Capitals,bat,Sunrisers Hyderabad,69,4,V Kohli,M Chinnaswamy Stadium,2016,False
+542,2016,Chandigarh,2016-04-28,Chennai Super Kings,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Royal Challengers Bangalore,64,3,MS Dhoni,PCA Stadium,2016,True
+543,2016,Bangalore,2016-04-15,Chennai Super Kings,Delhi Capitals,Delhi Capitals,bat,Chennai Super Kings,33,3,DJ Bravo,M Chinnaswamy Stadium,2016,False
+544,2016,Hyderabad,2016-04-22,Punjab Kings,Mumbai Indians,Punjab Kings,bat,Mumbai Indians,31,8,AB de Villiers,Rajiv Gandhi Stadium,2016,False
+545,2016,Jaipur,2016-04-23,Punjab Kings,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,Punjab Kings,25,6,SL Malinga,Sawai Mansingh Stadium,2016,False
+546,2016,Delhi,2016-04-29,Sunrisers Hyderabad,Punjab Kings,Punjab Kings,bat,Sunrisers Hyderabad,1,6,MS Dhoni,Arun Jaitley Stadium,2016,False
+547,2016,Chennai,2016-04-01,Royal Challengers Bangalore,Punjab Kings,Royal Challengers Bangalore,bat,Royal Challengers Bangalore,40,8,SL Malinga,MA Chidambaram Stadium,2016,True
+548,2016,Bangalore,2016-04-06,Delhi Capitals,Mumbai Indians,Delhi Capitals,bat,Mumbai Indians,9,6,MS Dhoni,M Chinnaswamy Stadium,2016,False
+549,2016,Jaipur,2016-04-10,Rajasthan Royals,Kolkata Knight Riders,Kolkata Knight Riders,bat,Rajasthan Royals,50,7,YS Chahal,Sawai Mansingh Stadium,2016,False
+550,2016,Chennai,2016-04-02,Delhi Capitals,Chennai Super Kings,Chennai Super Kings,bat,Chennai Super Kings,35,1,SL Malinga,MA Chidambaram Stadium,2016,True
+551,2016,Mumbai,2016-04-05,Sunrisers Hyderabad,Punjab Kings,Sunrisers Hyderabad,bat,Punjab Kings,47,4,DJ Bravo,Wankhede Stadium,2016,False
+552,2016,Bangalore,2016-04-24,Chennai Super Kings,Kolkata Knight Riders,Kolkata Knight Riders,field,Chennai Super Kings,8,3,V Kohli,M Chinnaswamy Stadium,2016,False
+553,2016,Chandigarh,2016-04-10,Rajasthan Royals,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,Rajasthan Royals,16,1,MS Dhoni,PCA Stadium,2016,False
+554,2016,Jaipur,2016-04-04,Rajasthan Royals,Kolkata Knight Riders,Kolkata Knight Riders,bat,Rajasthan Royals,19,7,YS Chahal,Sawai Mansingh Stadium,2016,False
+555,2016,Jaipur,2016-04-19,Chennai Super Kings,Sunrisers Hyderabad,Chennai Super Kings,field,Chennai Super Kings,51,9,V Kohli,Sawai Mansingh Stadium,2016,True
+556,2016,Mumbai,2016-04-10,Delhi Capitals,Kolkata Knight Riders,Delhi Capitals,bat,Kolkata Knight Riders,18,0,AB de Villiers,Wankhede Stadium,2016,False
+557,2016,Bangalore,2016-04-04,Chennai Super Kings,Rajasthan Royals,Rajasthan Royals,bat,Rajasthan Royals,6,3,YS Chahal,M Chinnaswamy Stadium,2016,True
+558,2016,Chennai,2016-04-08,Kolkata Knight Riders,Chennai Super Kings,Chennai Super Kings,field,Chennai Super Kings,28,6,AB de Villiers,MA Chidambaram Stadium,2016,True
+559,2016,Mumbai,2016-04-13,Punjab Kings,Delhi Capitals,Punjab Kings,bat,Delhi Capitals,62,2,AB de Villiers,Wankhede Stadium,2016,False
+560,2016,Chennai,2016-04-12,Mumbai Indians,Rajasthan Royals,Rajasthan Royals,bat,Rajasthan Royals,32,7,DJ Bravo,MA Chidambaram Stadium,2016,True
+561,2016,Delhi,2016-04-23,Mumbai Indians,Kolkata Knight Riders,Mumbai Indians,bat,Mumbai Indians,47,1,AB de Villiers,Arun Jaitley Stadium,2016,True
+562,2016,Kolkata,2016-04-02,Mumbai Indians,Punjab Kings,Punjab Kings,field,Punjab Kings,43,5,SK Raina,Eden Gardens,2016,True
+563,2016,Chandigarh,2016-04-07,Mumbai Indians,Delhi Capitals,Delhi Capitals,bat,Mumbai Indians,47,2,DJ Bravo,PCA Stadium,2016,False
+564,2016,Chandigarh,2016-04-03,Chennai Super Kings,Punjab Kings,Chennai Super Kings,bat,Chennai Super Kings,68,6,SK Raina,PCA Stadium,2016,True
+565,2016,Mumbai,2016-04-11,Sunrisers Hyderabad,Royal Challengers Bangalore,Sunrisers Hyderabad,field,Sunrisers Hyderabad,37,7,MS Dhoni,Wankhede Stadium,2016,True
+566,2016,Mumbai,2016-04-10,Mumbai Indians,Sunrisers Hyderabad,Mumbai Indians,field,Sunrisers Hyderabad,16,0,RG Sharma,Wankhede Stadium,2016,False
+567,2016,Chennai,2016-04-21,Delhi Capitals,Chennai Super Kings,Chennai Super Kings,bat,Chennai Super Kings,3,1,SK Raina,MA Chidambaram Stadium,2016,True
+568,2016,Kolkata,2016-04-25,Delhi Capitals,Punjab Kings,Punjab Kings,bat,Delhi Capitals,11,8,MS Dhoni,Eden Gardens,2016,False
+569,2016,Bangalore,2016-04-29,Sunrisers Hyderabad,Delhi Capitals,Delhi Capitals,field,Delhi Capitals,75,5,MS Dhoni,M Chinnaswamy Stadium,2016,True
+570,2016,Jaipur,2016-04-09,Kolkata Knight Riders,Mumbai Indians,Mumbai Indians,field,Kolkata Knight Riders,0,9,DJ Bravo,Sawai Mansingh Stadium,2016,False
+571,2016,Mumbai,2016-04-19,Kolkata Knight Riders,Mumbai Indians,Mumbai Indians,field,Mumbai Indians,37,7,RG Sharma,Wankhede Stadium,2016,True
+572,2016,Chennai,2016-04-24,Kolkata Knight Riders,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,Kolkata Knight Riders,56,3,YS Chahal,MA Chidambaram Stadium,2016,False
+573,2016,Chennai,2016-04-25,Sunrisers Hyderabad,Punjab Kings,Punjab Kings,field,Punjab Kings,74,6,MS Dhoni,MA Chidambaram Stadium,2016,True
+574,2016,Chennai,2016-04-15,Punjab Kings,Chennai Super Kings,Punjab Kings,bat,Chennai Super Kings,32,4,MS Dhoni,MA Chidambaram Stadium,2016,False
+575,2017,Bangalore,2017-04-21,Mumbai Indians,Punjab Kings,Punjab Kings,bat,Punjab Kings,9,6,AB de Villiers,M Chinnaswamy Stadium,2017,True
+576,2017,Bangalore,2017-04-10,Royal Challengers Bangalore,Rajasthan Royals,Royal Challengers Bangalore,field,Royal Challengers Bangalore,18,1,SK Raina,M Chinnaswamy Stadium,2017,True
+577,2017,Mumbai,2017-04-08,Delhi Capitals,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Delhi Capitals,17,8,YS Chahal,Wankhede Stadium,2017,False
+578,2017,Chennai,2017-04-26,Rajasthan Royals,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Rajasthan Royals,75,1,RG Sharma,MA Chidambaram Stadium,2017,False
+579,2017,Jaipur,2017-04-26,Rajasthan Royals,Kolkata Knight Riders,Kolkata Knight Riders,bat,Rajasthan Royals,75,6,YS Chahal,Sawai Mansingh Stadium,2017,False
+580,2017,Mumbai,2017-04-21,Chennai Super Kings,Kolkata Knight Riders,Kolkata Knight Riders,field,Chennai Super Kings,49,9,YS Chahal,Wankhede Stadium,2017,False
+581,2017,Mumbai,2017-04-04,Mumbai Indians,Chennai Super Kings,Chennai Super Kings,bat,Chennai Super Kings,10,9,SK Raina,Wankhede Stadium,2017,True
+582,2017,Chandigarh,2017-04-13,Chennai Super Kings,Kolkata Knight Riders,Chennai Super Kings,bat,Chennai Super Kings,22,3,YS Chahal,PCA Stadium,2017,True
+583,2017,Bangalore,2017-04-09,Kolkata Knight Riders,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Kolkata Knight Riders,11,4,DJ Bravo,M Chinnaswamy Stadium,2017,False
+584,2017,Chennai,2017-04-13,Rajasthan Royals,Delhi Capitals,Delhi Capitals,bat,Rajasthan Royals,57,9,DJ Bravo,MA Chidambaram Stadium,2017,False
+585,2017,Mumbai,2017-04-15,Kolkata Knight Riders,Chennai Super Kings,Kolkata Knight Riders,field,Kolkata Knight Riders,37,4,SK Raina,Wankhede Stadium,2017,True
+586,2017,Chandigarh,2017-04-04,Mumbai Indians,Rajasthan Royals,Mumbai Indians,field,Rajasthan Royals,24,6,AB de Villiers,PCA Stadium,2017,False
+587,2017,Hyderabad,2017-04-25,Punjab Kings,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,Punjab Kings,77,3,SK Raina,Rajiv Gandhi Stadium,2017,False
+588,2017,Chennai,2017-04-10,Punjab Kings,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Punjab Kings,0,6,YS Chahal,MA Chidambaram Stadium,2017,False
+589,2017,Chennai,2017-04-17,Rajasthan Royals,Punjab Kings,Punjab Kings,field,Rajasthan Royals,61,5,SL Malinga,MA Chidambaram Stadium,2017,False
+590,2017,Chandigarh,2017-04-23,Chennai Super Kings,Rajasthan Royals,Rajasthan Royals,bat,Rajasthan Royals,30,7,YS Chahal,PCA Stadium,2017,True
+591,2017,Jaipur,2017-04-27,Delhi Capitals,Rajasthan Royals,Delhi Capitals,bat,Delhi Capitals,67,3,RG Sharma,Sawai Mansingh Stadium,2017,True
+592,2017,Jaipur,2017-04-21,Kolkata Knight Riders,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,Royal Challengers Bangalore,55,3,SL Malinga,Sawai Mansingh Stadium,2017,True
+593,2017,Delhi,2017-04-15,Sunrisers Hyderabad,Mumbai Indians,Mumbai Indians,field,Sunrisers Hyderabad,16,1,SK Raina,Arun Jaitley Stadium,2017,False
+594,2017,Bangalore,2017-04-19,Mumbai Indians,Rajasthan Royals,Rajasthan Royals,field,Rajasthan Royals,43,6,V Kohli,M Chinnaswamy Stadium,2017,True
+595,2017,Chennai,2017-04-09,Rajasthan Royals,Mumbai Indians,Rajasthan Royals,field,Mumbai Indians,76,6,SK Raina,MA Chidambaram Stadium,2017,False
+596,2017,Mumbai,2017-04-07,Sunrisers Hyderabad,Mumbai Indians,Mumbai Indians,bat,Mumbai Indians,77,4,DJ Bravo,Wankhede Stadium,2017,True
+597,2017,Delhi,2017-04-08,Kolkata Knight Riders,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,Royal Challengers Bangalore,37,2,AB de Villiers,Arun Jaitley Stadium,2017,True
+598,2017,Bangalore,2017-04-10,Royal Challengers Bangalore,Kolkata Knight Riders,Royal Challengers Bangalore,field,Kolkata Knight Riders,5,8,V Kohli,M Chinnaswamy Stadium,2017,False
+599,2017,Bangalore,2017-04-20,Mumbai Indians,Punjab Kings,Punjab Kings,field,Mumbai Indians,53,8,AB de Villiers,M Chinnaswamy Stadium,2017,False
+600,2017,Kolkata,2017-04-10,Royal Challengers Bangalore,Sunrisers Hyderabad,Royal Challengers Bangalore,bat,Royal Challengers Bangalore,20,2,V Kohli,Eden Gardens,2017,True
+601,2017,Delhi,2017-04-02,Royal Challengers Bangalore,Rajasthan Royals,Rajasthan Royals,field,Rajasthan Royals,55,6,YS Chahal,Arun Jaitley Stadium,2017,True
+602,2017,Chennai,2017-04-19,Chennai Super Kings,Punjab Kings,Chennai Super Kings,bat,Chennai Super Kings,6,5,SL Malinga,MA Chidambaram Stadium,2017,True
+603,2017,Hyderabad,2017-04-04,Rajasthan Royals,Sunrisers Hyderabad,Rajasthan Royals,field,Rajasthan Royals,18,0,SK Raina,Rajiv Gandhi Stadium,2017,True
+604,2017,Bangalore,2017-04-06,Punjab Kings,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Punjab Kings,24,4,DJ Bravo,M Chinnaswamy Stadium,2017,False
+605,2017,Chennai,2017-04-25,Sunrisers Hyderabad,Chennai Super Kings,Chennai Super Kings,bat,Chennai Super Kings,11,1,V Kohli,MA Chidambaram Stadium,2017,True
+606,2017,Bangalore,2017-04-24,Royal Challengers Bangalore,Chennai Super Kings,Chennai Super Kings,bat,Royal Challengers Bangalore,59,2,DJ Bravo,M Chinnaswamy Stadium,2017,False
+607,2017,Chennai,2017-04-15,Chennai Super Kings,Rajasthan Royals,Chennai Super Kings,bat,Chennai Super Kings,58,6,AB de Villiers,MA Chidambaram Stadium,2017,True
+608,2017,Chennai,2017-04-12,Delhi Capitals,Mumbai Indians,Delhi Capitals,bat,Delhi Capitals,71,5,SL Malinga,MA Chidambaram Stadium,2017,True
+609,2017,Mumbai,2017-04-14,Kolkata Knight Riders,Mumbai Indians,Kolkata Knight Riders,bat,Kolkata Knight Riders,71,2,RG Sharma,Wankhede Stadium,2017,True
+610,2017,Bangalore,2017-04-02,Mumbai Indians,Rajasthan Royals,Rajasthan Royals,bat,Rajasthan Royals,77,5,SL Malinga,M Chinnaswamy Stadium,2017,True
+611,2017,Bangalore,2017-04-10,Chennai Super Kings,Sunrisers Hyderabad,Chennai Super Kings,bat,Chennai Super Kings,4,1,MS Dhoni,M Chinnaswamy Stadium,2017,True
+612,2017,Mumbai,2017-04-04,Kolkata Knight Riders,Mumbai Indians,Mumbai Indians,field,Mumbai Indians,70,8,SL Malinga,Wankhede Stadium,2017,True
+613,2017,Hyderabad,2017-04-02,Mumbai Indians,Sunrisers Hyderabad,Mumbai Indians,field,Mumbai Indians,43,5,MS Dhoni,Rajiv Gandhi Stadium,2017,True
+614,2017,Bangalore,2017-04-29,Mumbai Indians,Punjab Kings,Mumbai Indians,bat,Mumbai Indians,47,0,SL Malinga,M Chinnaswamy Stadium,2017,True
+615,2017,Chandigarh,2017-04-10,Sunrisers Hyderabad,Punjab Kings,Punjab Kings,bat,Sunrisers Hyderabad,8,2,SK Raina,PCA Stadium,2017,False
+616,2017,Chandigarh,2017-04-22,Mumbai Indians,Chennai Super Kings,Mumbai Indians,bat,Chennai Super Kings,34,7,AB de Villiers,PCA Stadium,2017,False
+617,2017,Kolkata,2017-04-17,Sunrisers Hyderabad,Punjab Kings,Punjab Kings,field,Sunrisers Hyderabad,1,8,SK Raina,Eden Gardens,2017,False
+618,2017,Jaipur,2017-04-03,Mumbai Indians,Rajasthan Royals,Rajasthan Royals,bat,Mumbai Indians,59,9,AB de Villiers,Sawai Mansingh Stadium,2017,False
+619,2017,Chandigarh,2017-04-10,Chennai Super Kings,Kolkata Knight Riders,Chennai Super Kings,field,Chennai Super Kings,56,7,DJ Bravo,PCA Stadium,2017,True
+620,2017,Delhi,2017-04-24,Rajasthan Royals,Chennai Super Kings,Rajasthan Royals,field,Rajasthan Royals,9,9,AB de Villiers,Arun Jaitley Stadium,2017,True
+621,2017,Chandigarh,2017-04-20,Royal Challengers Bangalore,Punjab Kings,Punjab Kings,bat,Royal Challengers Bangalore,56,1,MS Dhoni,PCA Stadium,2017,False
+622,2017,Hyderabad,2017-04-06,Sunrisers Hyderabad,Chennai Super Kings,Sunrisers Hyderabad,bat,Sunrisers Hyderabad,37,1,YS Chahal,Rajiv Gandhi Stadium,2017,True
+623,2017,Mumbai,2017-04-22,Kolkata Knight Riders,Chennai Super Kings,Kolkata Knight Riders,bat,Chennai Super Kings,4,6,MS Dhoni,Wankhede Stadium,2017,False
+624,2017,Chennai,2017-04-27,Royal Challengers Bangalore,Mumbai Indians,Mumbai Indians,field,Royal Challengers Bangalore,47,1,SL Malinga,MA Chidambaram Stadium,2017,False
+625,2017,Kolkata,2017-04-05,Punjab Kings,Delhi Capitals,Punjab Kings,bat,Delhi Capitals,52,6,SK Raina,Eden Gardens,2017,False
+626,2017,Jaipur,2017-04-21,Punjab Kings,Rajasthan Royals,Rajasthan Royals,bat,Rajasthan Royals,58,5,SK Raina,Sawai Mansingh Stadium,2017,True
+627,2017,Chandigarh,2017-04-29,Mumbai Indians,Punjab Kings,Mumbai Indians,bat,Mumbai Indians,53,9,RG Sharma,PCA Stadium,2017,True
+628,2017,Chennai,2017-04-11,Delhi Capitals,Chennai Super Kings,Delhi Capitals,bat,Chennai Super Kings,26,0,SK Raina,MA Chidambaram Stadium,2017,False
+629,2017,Jaipur,2017-04-03,Delhi Capitals,Mumbai Indians,Mumbai Indians,bat,Delhi Capitals,34,6,V Kohli,Sawai Mansingh Stadium,2017,False
+630,2017,Bangalore,2017-04-29,Chennai Super Kings,Punjab Kings,Punjab Kings,field,Punjab Kings,63,9,SK Raina,M Chinnaswamy Stadium,2017,True
+631,2017,Bangalore,2017-04-22,Delhi Capitals,Kolkata Knight Riders,Kolkata Knight Riders,field,Kolkata Knight Riders,48,5,YS Chahal,M Chinnaswamy Stadium,2017,True
+632,2017,Hyderabad,2017-04-12,Rajasthan Royals,Punjab Kings,Rajasthan Royals,bat,Punjab Kings,25,7,SK Raina,Rajiv Gandhi Stadium,2017,False
+633,2018,Jaipur,2018-04-11,Chennai Super Kings,Rajasthan Royals,Chennai Super Kings,field,Rajasthan Royals,20,1,DJ Bravo,Sawai Mansingh Stadium,2018,False
+634,2018,Chandigarh,2018-04-08,Mumbai Indians,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,Mumbai Indians,70,5,SK Raina,PCA Stadium,2018,False
+635,2018,Delhi,2018-04-16,Mumbai Indians,Rajasthan Royals,Mumbai Indians,field,Mumbai Indians,8,9,MS Dhoni,Arun Jaitley Stadium,2018,True
+636,2018,Mumbai,2018-04-08,Kolkata Knight Riders,Punjab Kings,Punjab Kings,bat,Kolkata Knight Riders,79,5,AB de Villiers,Wankhede Stadium,2018,False
+637,2018,Chandigarh,2018-04-13,Chennai Super Kings,Kolkata Knight Riders,Chennai Super Kings,bat,Chennai Super Kings,28,2,V Kohli,PCA Stadium,2018,True
+638,2018,Kolkata,2018-04-26,Punjab Kings,Sunrisers Hyderabad,Sunrisers Hyderabad,field,Punjab Kings,45,1,V Kohli,Eden Gardens,2018,False
+639,2018,Delhi,2018-04-03,Rajasthan Royals,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,Royal Challengers Bangalore,5,9,DJ Bravo,Arun Jaitley Stadium,2018,True
+640,2018,Bangalore,2018-04-07,Mumbai Indians,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Mumbai Indians,23,3,V Kohli,M Chinnaswamy Stadium,2018,False
+641,2018,Hyderabad,2018-04-23,Sunrisers Hyderabad,Chennai Super Kings,Sunrisers Hyderabad,bat,Sunrisers Hyderabad,74,7,DJ Bravo,Rajiv Gandhi Stadium,2018,True
+642,2018,Chandigarh,2018-04-28,Kolkata Knight Riders,Sunrisers Hyderabad,Kolkata Knight Riders,field,Kolkata Knight Riders,79,7,YS Chahal,PCA Stadium,2018,True
+643,2018,Bangalore,2018-04-11,Royal Challengers Bangalore,Delhi Capitals,Royal Challengers Bangalore,field,Royal Challengers Bangalore,68,2,SK Raina,M Chinnaswamy Stadium,2018,True
+644,2018,Kolkata,2018-04-07,Royal Challengers Bangalore,Delhi Capitals,Delhi Capitals,bat,Royal Challengers Bangalore,2,6,V Kohli,Eden Gardens,2018,False
+645,2018,Chennai,2018-04-21,Sunrisers Hyderabad,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Royal Challengers Bangalore,35,0,AB de Villiers,MA Chidambaram Stadium,2018,True
+646,2018,Mumbai,2018-04-05,Chennai Super Kings,Delhi Capitals,Delhi Capitals,field,Chennai Super Kings,50,5,YS Chahal,Wankhede Stadium,2018,False
+647,2018,Chennai,2018-04-22,Punjab Kings,Chennai Super Kings,Chennai Super Kings,field,Punjab Kings,65,4,AB de Villiers,MA Chidambaram Stadium,2018,False
+648,2018,Mumbai,2018-04-14,Kolkata Knight Riders,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,Kolkata Knight Riders,48,4,MS Dhoni,Wankhede Stadium,2018,False
+649,2018,Kolkata,2018-04-20,Punjab Kings,Chennai Super Kings,Punjab Kings,field,Punjab Kings,1,2,V Kohli,Eden Gardens,2018,True
+650,2018,Kolkata,2018-04-05,Sunrisers Hyderabad,Rajasthan Royals,Rajasthan Royals,bat,Rajasthan Royals,31,9,RG Sharma,Eden Gardens,2018,True
+651,2018,Mumbai,2018-04-25,Sunrisers Hyderabad,Kolkata Knight Riders,Kolkata Knight Riders,field,Kolkata Knight Riders,28,1,DJ Bravo,Wankhede Stadium,2018,True
+652,2018,Mumbai,2018-04-17,Delhi Capitals,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Royal Challengers Bangalore,43,6,YS Chahal,Wankhede Stadium,2018,True
+653,2018,Chennai,2018-04-18,Mumbai Indians,Delhi Capitals,Delhi Capitals,field,Mumbai Indians,57,3,MS Dhoni,MA Chidambaram Stadium,2018,False
+654,2018,Delhi,2018-04-08,Sunrisers Hyderabad,Chennai Super Kings,Sunrisers Hyderabad,field,Chennai Super Kings,43,1,AB de Villiers,Arun Jaitley Stadium,2018,False
+655,2018,Hyderabad,2018-04-18,Royal Challengers Bangalore,Kolkata Knight Riders,Royal Challengers Bangalore,field,Royal Challengers Bangalore,75,2,MS Dhoni,Rajiv Gandhi Stadium,2018,True
+656,2018,Mumbai,2018-04-19,Rajasthan Royals,Kolkata Knight Riders,Rajasthan Royals,field,Kolkata Knight Riders,12,6,AB de Villiers,Wankhede Stadium,2018,False
+657,2018,Bangalore,2018-04-15,Punjab Kings,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Punjab Kings,1,1,SK Raina,M Chinnaswamy Stadium,2018,False
+658,2018,Mumbai,2018-04-02,Mumbai Indians,Kolkata Knight Riders,Kolkata Knight Riders,bat,Mumbai Indians,29,6,SL Malinga,Wankhede Stadium,2018,False
+659,2018,Hyderabad,2018-04-11,Royal Challengers Bangalore,Mumbai Indians,Mumbai Indians,field,Royal Challengers Bangalore,59,9,V Kohli,Rajiv Gandhi Stadium,2018,False
+660,2018,Delhi,2018-04-04,Delhi Capitals,Sunrisers Hyderabad,Sunrisers Hyderabad,field,Sunrisers Hyderabad,51,5,SK Raina,Arun Jaitley Stadium,2018,True
+661,2018,Mumbai,2018-04-15,Royal Challengers Bangalore,Rajasthan Royals,Rajasthan Royals,field,Rajasthan Royals,72,2,AB de Villiers,Wankhede Stadium,2018,True
+662,2018,Kolkata,2018-04-08,Rajasthan Royals,Chennai Super Kings,Chennai Super Kings,bat,Rajasthan Royals,25,2,YS Chahal,Eden Gardens,2018,False
+663,2018,Jaipur,2018-04-16,Rajasthan Royals,Kolkata Knight Riders,Rajasthan Royals,bat,Rajasthan Royals,22,6,MS Dhoni,Sawai Mansingh Stadium,2018,True
+664,2018,Hyderabad,2018-04-15,Sunrisers Hyderabad,Kolkata Knight Riders,Sunrisers Hyderabad,field,Sunrisers Hyderabad,12,0,RG Sharma,Rajiv Gandhi Stadium,2018,True
+665,2018,Jaipur,2018-04-01,Sunrisers Hyderabad,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Sunrisers Hyderabad,25,0,V Kohli,Sawai Mansingh Stadium,2018,False
+666,2018,Chandigarh,2018-04-28,Punjab Kings,Kolkata Knight Riders,Kolkata Knight Riders,bat,Punjab Kings,73,0,SL Malinga,PCA Stadium,2018,False
+667,2018,Chandigarh,2018-04-07,Mumbai Indians,Rajasthan Royals,Rajasthan Royals,bat,Mumbai Indians,49,8,SK Raina,PCA Stadium,2018,False
+668,2018,Mumbai,2018-04-13,Sunrisers Hyderabad,Rajasthan Royals,Sunrisers Hyderabad,field,Rajasthan Royals,50,9,MS Dhoni,Wankhede Stadium,2018,False
+669,2018,Mumbai,2018-04-19,Mumbai Indians,Delhi Capitals,Mumbai Indians,field,Delhi Capitals,66,1,SL Malinga,Wankhede Stadium,2018,False
+670,2018,Mumbai,2018-04-27,Chennai Super Kings,Punjab Kings,Punjab Kings,field,Chennai Super Kings,62,1,AB de Villiers,Wankhede Stadium,2018,False
+671,2018,Chennai,2018-04-14,Royal Challengers Bangalore,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,Royal Challengers Bangalore,28,2,YS Chahal,MA Chidambaram Stadium,2018,False
+672,2018,Chandigarh,2018-04-19,Punjab Kings,Delhi Capitals,Delhi Capitals,bat,Delhi Capitals,1,7,SL Malinga,PCA Stadium,2018,True
+673,2018,Chandigarh,2018-04-01,Royal Challengers Bangalore,Delhi Capitals,Delhi Capitals,field,Royal Challengers Bangalore,52,2,DJ Bravo,PCA Stadium,2018,False
+674,2018,Hyderabad,2018-04-23,Rajasthan Royals,Kolkata Knight Riders,Rajasthan Royals,field,Rajasthan Royals,43,3,AB de Villiers,Rajiv Gandhi Stadium,2018,True
+675,2018,Chandigarh,2018-04-14,Rajasthan Royals,Punjab Kings,Rajasthan Royals,field,Punjab Kings,29,4,V Kohli,PCA Stadium,2018,False
+676,2018,Jaipur,2018-04-14,Royal Challengers Bangalore,Chennai Super Kings,Chennai Super Kings,bat,Royal Challengers Bangalore,36,2,AB de Villiers,Sawai Mansingh Stadium,2018,False
+677,2018,Delhi,2018-04-21,Punjab Kings,Sunrisers Hyderabad,Punjab Kings,field,Punjab Kings,57,4,AB de Villiers,Arun Jaitley Stadium,2018,True
+678,2018,Chennai,2018-04-25,Sunrisers Hyderabad,Chennai Super Kings,Chennai Super Kings,field,Sunrisers Hyderabad,31,9,DJ Bravo,MA Chidambaram Stadium,2018,False
+679,2018,Chandigarh,2018-04-25,Chennai Super Kings,Royal Challengers Bangalore,Chennai Super Kings,bat,Royal Challengers Bangalore,56,2,RG Sharma,PCA Stadium,2018,False
+680,2018,Kolkata,2018-04-28,Punjab Kings,Mumbai Indians,Punjab Kings,bat,Mumbai Indians,52,3,SL Malinga,Eden Gardens,2018,False
+681,2018,Chennai,2018-04-07,Rajasthan Royals,Kolkata Knight Riders,Kolkata Knight Riders,bat,Rajasthan Royals,45,7,YS Chahal,MA Chidambaram Stadium,2018,False
+682,2018,Chennai,2018-04-15,Punjab Kings,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,Sunrisers Hyderabad,35,0,SL Malinga,MA Chidambaram Stadium,2018,True
+683,2018,Chennai,2018-04-05,Kolkata Knight Riders,Rajasthan Royals,Rajasthan Royals,bat,Rajasthan Royals,59,6,YS Chahal,MA Chidambaram Stadium,2018,True
+684,2018,Mumbai,2018-04-21,Royal Challengers Bangalore,Sunrisers Hyderabad,Royal Challengers Bangalore,bat,Royal Challengers Bangalore,16,6,V Kohli,Wankhede Stadium,2018,True
+685,2018,Delhi,2018-04-18,Punjab Kings,Rajasthan Royals,Punjab Kings,bat,Rajasthan Royals,22,0,SL Malinga,Arun Jaitley Stadium,2018,False
+686,2018,Hyderabad,2018-04-03,Kolkata Knight Riders,Rajasthan Royals,Kolkata Knight Riders,bat,Kolkata Knight Riders,33,3,V Kohli,Rajiv Gandhi Stadium,2018,True
+687,2018,Hyderabad,2018-04-17,Mumbai Indians,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,Mumbai Indians,79,6,YS Chahal,Rajiv Gandhi Stadium,2018,False
+688,2018,Chandigarh,2018-04-17,Rajasthan Royals,Delhi Capitals,Delhi Capitals,bat,Delhi Capitals,31,8,DJ Bravo,PCA Stadium,2018,True
+689,2018,Kolkata,2018-04-20,Rajasthan Royals,Sunrisers Hyderabad,Rajasthan Royals,bat,Sunrisers Hyderabad,69,6,V Kohli,Eden Gardens,2018,False
+690,2018,Hyderabad,2018-04-26,Royal Challengers Bangalore,Punjab Kings,Royal Challengers Bangalore,field,Royal Challengers Bangalore,53,6,DJ Bravo,Rajiv Gandhi Stadium,2018,True
+691,2018,Chennai,2018-04-16,Sunrisers Hyderabad,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Royal Challengers Bangalore,23,5,RG Sharma,MA Chidambaram Stadium,2018,True
+692,2018,Kolkata,2018-04-08,Rajasthan Royals,Punjab Kings,Punjab Kings,bat,Punjab Kings,19,5,MS Dhoni,Eden Gardens,2018,True
+693,2018,Mumbai,2018-04-16,Chennai Super Kings,Mumbai Indians,Chennai Super Kings,bat,Chennai Super Kings,18,4,SK Raina,Wankhede Stadium,2018,True
+694,2018,Hyderabad,2018-04-18,Mumbai Indians,Punjab Kings,Mumbai Indians,field,Punjab Kings,37,6,RG Sharma,Rajiv Gandhi Stadium,2018,False
+695,2018,Delhi,2018-04-18,Sunrisers Hyderabad,Mumbai Indians,Mumbai Indians,bat,Sunrisers Hyderabad,54,1,DJ Bravo,Arun Jaitley Stadium,2018,False
+696,2018,Delhi,2018-04-07,Rajasthan Royals,Delhi Capitals,Delhi Capitals,field,Rajasthan Royals,77,7,AB de Villiers,Arun Jaitley Stadium,2018,False
+697,2018,Delhi,2018-04-28,Royal Challengers Bangalore,Sunrisers Hyderabad,Royal Challengers Bangalore,field,Sunrisers Hyderabad,49,6,SK Raina,Arun Jaitley Stadium,2018,False
+698,2018,Chennai,2018-04-01,Chennai Super Kings,Sunrisers Hyderabad,Chennai Super Kings,bat,Sunrisers Hyderabad,71,2,V Kohli,MA Chidambaram Stadium,2018,False
+699,2018,Bangalore,2018-04-13,Rajasthan Royals,Sunrisers Hyderabad,Rajasthan Royals,field,Sunrisers Hyderabad,65,1,SL Malinga,M Chinnaswamy Stadium,2018,False
+700,2018,Kolkata,2018-04-24,Kolkata Knight Riders,Sunrisers Hyderabad,Sunrisers Hyderabad,field,Sunrisers Hyderabad,5,1,YS Chahal,Eden Gardens,2018,True
+701,2018,Bangalore,2018-04-25,Mumbai Indians,Punjab Kings,Mumbai Indians,field,Punjab Kings,27,7,AB de Villiers,M Chinnaswamy Stadium,2018,False
+702,2018,Chennai,2018-04-28,Mumbai Indians,Royal Challengers Bangalore,Mumbai Indians,field,Mumbai Indians,77,1,AB de Villiers,MA Chidambaram Stadium,2018,True
+703,2019,Chennai,2019-04-08,Mumbai Indians,Punjab Kings,Mumbai Indians,bat,Mumbai Indians,62,9,V Kohli,MA Chidambaram Stadium,2019,True
+704,2019,Chennai,2019-04-18,Punjab Kings,Mumbai Indians,Mumbai Indians,field,Mumbai Indians,24,6,DJ Bravo,MA Chidambaram Stadium,2019,True
+705,2019,Chandigarh,2019-04-28,Mumbai Indians,Chennai Super Kings,Chennai Super Kings,field,Mumbai Indians,10,7,RG Sharma,PCA Stadium,2019,False
+706,2019,Chennai,2019-04-09,Mumbai Indians,Royal Challengers Bangalore,Mumbai Indians,field,Mumbai Indians,47,9,V Kohli,MA Chidambaram Stadium,2019,True
+707,2019,Chandigarh,2019-04-10,Chennai Super Kings,Delhi Capitals,Chennai Super Kings,field,Chennai Super Kings,62,3,RG Sharma,PCA Stadium,2019,True
+708,2019,Kolkata,2019-04-22,Mumbai Indians,Chennai Super Kings,Mumbai Indians,field,Chennai Super Kings,2,4,V Kohli,Eden Gardens,2019,False
+709,2019,Delhi,2019-04-27,Rajasthan Royals,Mumbai Indians,Rajasthan Royals,field,Mumbai Indians,1,8,SL Malinga,Arun Jaitley Stadium,2019,False
+710,2019,Mumbai,2019-04-15,Sunrisers Hyderabad,Royal Challengers Bangalore,Sunrisers Hyderabad,field,Royal Challengers Bangalore,5,7,SK Raina,Wankhede Stadium,2019,False
+711,2019,Mumbai,2019-04-08,Delhi Capitals,Chennai Super Kings,Chennai Super Kings,field,Delhi Capitals,56,9,MS Dhoni,Wankhede Stadium,2019,False
+712,2019,Mumbai,2019-04-03,Delhi Capitals,Punjab Kings,Punjab Kings,field,Punjab Kings,61,6,DJ Bravo,Wankhede Stadium,2019,True
+713,2019,Hyderabad,2019-04-08,Rajasthan Royals,Mumbai Indians,Rajasthan Royals,bat,Mumbai Indians,53,4,RG Sharma,Rajiv Gandhi Stadium,2019,False
+714,2019,Delhi,2019-04-09,Sunrisers Hyderabad,Rajasthan Royals,Rajasthan Royals,field,Rajasthan Royals,32,0,SK Raina,Arun Jaitley Stadium,2019,True
+715,2019,Delhi,2019-04-01,Royal Challengers Bangalore,Kolkata Knight Riders,Kolkata Knight Riders,bat,Royal Challengers Bangalore,19,8,SL Malinga,Arun Jaitley Stadium,2019,False
+716,2019,Mumbai,2019-04-17,Rajasthan Royals,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Rajasthan Royals,10,5,AB de Villiers,Wankhede Stadium,2019,False
+717,2019,Chandigarh,2019-04-03,Punjab Kings,Kolkata Knight Riders,Punjab Kings,field,Kolkata Knight Riders,76,3,SL Malinga,PCA Stadium,2019,False
+718,2019,Mumbai,2019-04-26,Mumbai Indians,Chennai Super Kings,Mumbai Indians,bat,Chennai Super Kings,63,6,AB de Villiers,Wankhede Stadium,2019,False
+719,2019,Jaipur,2019-04-23,Delhi Capitals,Punjab Kings,Punjab Kings,bat,Delhi Capitals,35,8,YS Chahal,Sawai Mansingh Stadium,2019,False
+720,2019,Jaipur,2019-04-08,Punjab Kings,Sunrisers Hyderabad,Sunrisers Hyderabad,field,Punjab Kings,78,0,AB de Villiers,Sawai Mansingh Stadium,2019,False
+721,2019,Delhi,2019-04-13,Rajasthan Royals,Sunrisers Hyderabad,Rajasthan Royals,bat,Rajasthan Royals,30,4,YS Chahal,Arun Jaitley Stadium,2019,True
+722,2019,Jaipur,2019-04-07,Punjab Kings,Royal Challengers Bangalore,Punjab Kings,bat,Punjab Kings,37,2,DJ Bravo,Sawai Mansingh Stadium,2019,True
+723,2019,Mumbai,2019-04-14,Mumbai Indians,Kolkata Knight Riders,Mumbai Indians,field,Mumbai Indians,41,7,SL Malinga,Wankhede Stadium,2019,True
+724,2019,Chandigarh,2019-04-17,Sunrisers Hyderabad,Rajasthan Royals,Sunrisers Hyderabad,field,Rajasthan Royals,79,2,YS Chahal,PCA Stadium,2019,False
+725,2019,Bangalore,2019-04-12,Kolkata Knight Riders,Chennai Super Kings,Chennai Super Kings,bat,Chennai Super Kings,16,8,SL Malinga,M Chinnaswamy Stadium,2019,True
+726,2019,Kolkata,2019-04-02,Sunrisers Hyderabad,Rajasthan Royals,Rajasthan Royals,bat,Rajasthan Royals,53,8,DJ Bravo,Eden Gardens,2019,True
+727,2019,Mumbai,2019-04-12,Kolkata Knight Riders,Sunrisers Hyderabad,Kolkata Knight Riders,field,Sunrisers Hyderabad,69,3,SK Raina,Wankhede Stadium,2019,False
+728,2019,Kolkata,2019-04-20,Royal Challengers Bangalore,Delhi Capitals,Delhi Capitals,field,Delhi Capitals,50,6,SK Raina,Eden Gardens,2019,True
+729,2019,Jaipur,2019-04-26,Delhi Capitals,Rajasthan Royals,Rajasthan Royals,field,Rajasthan Royals,61,6,DJ Bravo,Sawai Mansingh Stadium,2019,True
+730,2019,Mumbai,2019-04-12,Chennai Super Kings,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Royal Challengers Bangalore,29,0,RG Sharma,Wankhede Stadium,2019,True
+731,2019,Bangalore,2019-04-23,Delhi Capitals,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,Delhi Capitals,31,9,RG Sharma,M Chinnaswamy Stadium,2019,False
+732,2019,Chandigarh,2019-04-08,Delhi Capitals,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,Delhi Capitals,53,4,YS Chahal,PCA Stadium,2019,False
+733,2019,Chandigarh,2019-04-18,Sunrisers Hyderabad,Mumbai Indians,Mumbai Indians,field,Mumbai Indians,51,6,YS Chahal,PCA Stadium,2019,True
+734,2019,Bangalore,2019-04-21,Rajasthan Royals,Sunrisers Hyderabad,Rajasthan Royals,bat,Rajasthan Royals,36,3,YS Chahal,M Chinnaswamy Stadium,2019,True
+735,2019,Chandigarh,2019-04-11,Kolkata Knight Riders,Royal Challengers Bangalore,Kolkata Knight Riders,bat,Royal Challengers Bangalore,72,2,SL Malinga,PCA Stadium,2019,False
+736,2019,Chandigarh,2019-04-16,Chennai Super Kings,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,Chennai Super Kings,11,1,SL Malinga,PCA Stadium,2019,False
+737,2019,Chennai,2019-04-07,Royal Challengers Bangalore,Mumbai Indians,Royal Challengers Bangalore,bat,Royal Challengers Bangalore,67,1,SK Raina,MA Chidambaram Stadium,2019,True
+738,2019,Hyderabad,2019-04-08,Kolkata Knight Riders,Chennai Super Kings,Chennai Super Kings,bat,Kolkata Knight Riders,76,4,MS Dhoni,Rajiv Gandhi Stadium,2019,False
+739,2019,Kolkata,2019-04-29,Royal Challengers Bangalore,Punjab Kings,Royal Challengers Bangalore,bat,Punjab Kings,65,2,AB de Villiers,Eden Gardens,2019,False
+740,2019,Mumbai,2019-04-01,Kolkata Knight Riders,Punjab Kings,Punjab Kings,bat,Kolkata Knight Riders,64,2,DJ Bravo,Wankhede Stadium,2019,False
+741,2019,Bangalore,2019-04-03,Rajasthan Royals,Delhi Capitals,Rajasthan Royals,field,Rajasthan Royals,77,0,SL Malinga,M Chinnaswamy Stadium,2019,True
+742,2019,Chennai,2019-04-23,Punjab Kings,Kolkata Knight Riders,Kolkata Knight Riders,bat,Punjab Kings,4,3,AB de Villiers,MA Chidambaram Stadium,2019,False
+743,2019,Jaipur,2019-04-20,Rajasthan Royals,Kolkata Knight Riders,Rajasthan Royals,field,Rajasthan Royals,32,7,AB de Villiers,Sawai Mansingh Stadium,2019,True
+744,2019,Jaipur,2019-04-22,Chennai Super Kings,Rajasthan Royals,Chennai Super Kings,bat,Rajasthan Royals,73,1,DJ Bravo,Sawai Mansingh Stadium,2019,False
+745,2019,Chandigarh,2019-04-14,Punjab Kings,Chennai Super Kings,Punjab Kings,bat,Punjab Kings,23,2,SL Malinga,PCA Stadium,2019,True
+746,2019,Delhi,2019-04-11,Sunrisers Hyderabad,Chennai Super Kings,Chennai Super Kings,field,Chennai Super Kings,16,7,V Kohli,Arun Jaitley Stadium,2019,True
+747,2019,Bangalore,2019-04-06,Punjab Kings,Chennai Super Kings,Chennai Super Kings,field,Punjab Kings,75,6,SL Malinga,M Chinnaswamy Stadium,2019,False
+748,2019,Mumbai,2019-04-24,Punjab Kings,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Royal Challengers Bangalore,24,9,YS Chahal,Wankhede Stadium,2019,True
+749,2019,Bangalore,2019-04-06,Rajasthan Royals,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Royal Challengers Bangalore,10,9,MS Dhoni,M Chinnaswamy Stadium,2019,True
+750,2019,Chennai,2019-04-24,Chennai Super Kings,Mumbai Indians,Chennai Super Kings,field,Chennai Super Kings,23,8,YS Chahal,MA Chidambaram Stadium,2019,True
+751,2019,Jaipur,2019-04-06,Sunrisers Hyderabad,Kolkata Knight Riders,Sunrisers Hyderabad,bat,Sunrisers Hyderabad,66,7,SL Malinga,Sawai Mansingh Stadium,2019,True
+752,2019,Chennai,2019-04-07,Mumbai Indians,Punjab Kings,Mumbai Indians,bat,Punjab Kings,14,1,MS Dhoni,MA Chidambaram Stadium,2019,False
+753,2019,Chennai,2019-04-05,Rajasthan Royals,Delhi Capitals,Rajasthan Royals,field,Delhi Capitals,10,0,MS Dhoni,MA Chidambaram Stadium,2019,False
+754,2019,Jaipur,2019-04-12,Delhi Capitals,Sunrisers Hyderabad,Delhi Capitals,field,Sunrisers Hyderabad,21,3,MS Dhoni,Sawai Mansingh Stadium,2019,False
+755,2019,Bangalore,2019-04-23,Delhi Capitals,Kolkata Knight Riders,Delhi Capitals,bat,Kolkata Knight Riders,76,7,SK Raina,M Chinnaswamy Stadium,2019,False
+756,2019,Kolkata,2019-04-03,Mumbai Indians,Kolkata Knight Riders,Mumbai Indians,bat,Mumbai Indians,42,4,V Kohli,Eden Gardens,2019,True
+757,2019,Chennai,2019-04-14,Rajasthan Royals,Delhi Capitals,Delhi Capitals,field,Rajasthan Royals,75,9,DJ Bravo,MA Chidambaram Stadium,2019,False
+758,2019,Hyderabad,2019-04-24,Delhi Capitals,Sunrisers Hyderabad,Sunrisers Hyderabad,field,Delhi Capitals,70,3,RG Sharma,Rajiv Gandhi Stadium,2019,False
+759,2019,Bangalore,2019-04-08,Kolkata Knight Riders,Rajasthan Royals,Kolkata Knight Riders,bat,Rajasthan Royals,44,3,V Kohli,M Chinnaswamy Stadium,2019,False
+760,2019,Chandigarh,2019-04-15,Delhi Capitals,Punjab Kings,Delhi Capitals,field,Delhi Capitals,6,4,YS Chahal,PCA Stadium,2019,True
+761,2019,Hyderabad,2019-04-08,Royal Challengers Bangalore,Sunrisers Hyderabad,Royal Challengers Bangalore,field,Sunrisers Hyderabad,60,0,MS Dhoni,Rajiv Gandhi Stadium,2019,False
+762,2019,Bangalore,2019-04-05,Delhi Capitals,Mumbai Indians,Mumbai Indians,field,Mumbai Indians,3,8,SK Raina,M Chinnaswamy Stadium,2019,True
+763,2019,Kolkata,2019-04-25,Sunrisers Hyderabad,Rajasthan Royals,Sunrisers Hyderabad,bat,Rajasthan Royals,9,0,MS Dhoni,Eden Gardens,2019,False
+764,2019,Mumbai,2019-04-23,Chennai Super Kings,Punjab Kings,Punjab Kings,field,Punjab Kings,70,7,SL Malinga,Wankhede Stadium,2019,True
+765,2019,Delhi,2019-04-17,Delhi Capitals,Punjab Kings,Delhi Capitals,bat,Punjab Kings,50,5,SK Raina,Arun Jaitley Stadium,2019,False
+766,2020,Chandigarh,2020-04-21,Royal Challengers Bangalore,Kolkata Knight Riders,Kolkata Knight Riders,field,Kolkata Knight Riders,27,3,DJ Bravo,PCA Stadium,2020,True
+767,2020,Chennai,2020-04-10,Mumbai Indians,Delhi Capitals,Mumbai Indians,bat,Mumbai Indians,38,1,V Kohli,MA Chidambaram Stadium,2020,True
+768,2020,Chennai,2020-04-28,Kolkata Knight Riders,Chennai Super Kings,Chennai Super Kings,bat,Kolkata Knight Riders,47,0,MS Dhoni,MA Chidambaram Stadium,2020,False
+769,2020,Mumbai,2020-04-28,Sunrisers Hyderabad,Kolkata Knight Riders,Sunrisers Hyderabad,field,Sunrisers Hyderabad,22,0,V Kohli,Wankhede Stadium,2020,True
+770,2020,Chandigarh,2020-04-17,Mumbai Indians,Rajasthan Royals,Mumbai Indians,bat,Mumbai Indians,72,9,YS Chahal,PCA Stadium,2020,True
+771,2020,Bangalore,2020-04-16,Royal Challengers Bangalore,Sunrisers Hyderabad,Royal Challengers Bangalore,bat,Royal Challengers Bangalore,72,1,SK Raina,M Chinnaswamy Stadium,2020,True
+772,2020,Chennai,2020-04-02,Delhi Capitals,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,Sunrisers Hyderabad,42,9,DJ Bravo,MA Chidambaram Stadium,2020,True
+773,2020,Mumbai,2020-04-21,Mumbai Indians,Kolkata Knight Riders,Kolkata Knight Riders,field,Kolkata Knight Riders,71,1,SK Raina,Wankhede Stadium,2020,True
+774,2020,Kolkata,2020-04-11,Kolkata Knight Riders,Sunrisers Hyderabad,Kolkata Knight Riders,bat,Sunrisers Hyderabad,42,3,AB de Villiers,Eden Gardens,2020,False
+775,2020,Kolkata,2020-04-10,Sunrisers Hyderabad,Kolkata Knight Riders,Kolkata Knight Riders,bat,Kolkata Knight Riders,67,5,DJ Bravo,Eden Gardens,2020,True
+776,2020,Kolkata,2020-04-16,Rajasthan Royals,Punjab Kings,Punjab Kings,bat,Rajasthan Royals,29,8,YS Chahal,Eden Gardens,2020,False
+777,2020,Jaipur,2020-04-15,Delhi Capitals,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,Sunrisers Hyderabad,12,8,MS Dhoni,Sawai Mansingh Stadium,2020,True
+778,2020,Hyderabad,2020-04-02,Punjab Kings,Sunrisers Hyderabad,Punjab Kings,bat,Sunrisers Hyderabad,71,8,YS Chahal,Rajiv Gandhi Stadium,2020,False
+779,2020,Jaipur,2020-04-04,Delhi Capitals,Kolkata Knight Riders,Delhi Capitals,bat,Kolkata Knight Riders,9,5,AB de Villiers,Sawai Mansingh Stadium,2020,False
+780,2020,Bangalore,2020-04-15,Punjab Kings,Royal Challengers Bangalore,Punjab Kings,bat,Royal Challengers Bangalore,13,1,V Kohli,M Chinnaswamy Stadium,2020,False
+781,2020,Kolkata,2020-04-08,Mumbai Indians,Kolkata Knight Riders,Mumbai Indians,bat,Mumbai Indians,7,2,RG Sharma,Eden Gardens,2020,True
+782,2020,Hyderabad,2020-04-21,Kolkata Knight Riders,Chennai Super Kings,Kolkata Knight Riders,bat,Chennai Super Kings,75,4,YS Chahal,Rajiv Gandhi Stadium,2020,False
+783,2020,Kolkata,2020-04-12,Rajasthan Royals,Mumbai Indians,Mumbai Indians,field,Mumbai Indians,39,5,SL Malinga,Eden Gardens,2020,True
+784,2020,Bangalore,2020-04-09,Chennai Super Kings,Mumbai Indians,Chennai Super Kings,bat,Mumbai Indians,76,9,DJ Bravo,M Chinnaswamy Stadium,2020,False
+785,2020,Bangalore,2020-04-21,Rajasthan Royals,Mumbai Indians,Rajasthan Royals,bat,Mumbai Indians,65,9,DJ Bravo,M Chinnaswamy Stadium,2020,False
+786,2020,Chandigarh,2020-04-01,Kolkata Knight Riders,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Kolkata Knight Riders,16,7,DJ Bravo,PCA Stadium,2020,False
+787,2020,Bangalore,2020-04-03,Royal Challengers Bangalore,Mumbai Indians,Mumbai Indians,bat,Mumbai Indians,11,3,YS Chahal,M Chinnaswamy Stadium,2020,True
+788,2020,Mumbai,2020-04-27,Royal Challengers Bangalore,Punjab Kings,Royal Challengers Bangalore,bat,Punjab Kings,75,1,SL Malinga,Wankhede Stadium,2020,False
+789,2020,Chennai,2020-04-14,Kolkata Knight Riders,Punjab Kings,Kolkata Knight Riders,bat,Punjab Kings,63,5,DJ Bravo,MA Chidambaram Stadium,2020,False
+790,2020,Hyderabad,2020-04-24,Chennai Super Kings,Delhi Capitals,Delhi Capitals,bat,Delhi Capitals,56,2,MS Dhoni,Rajiv Gandhi Stadium,2020,True
+791,2020,Jaipur,2020-04-29,Kolkata Knight Riders,Rajasthan Royals,Kolkata Knight Riders,bat,Kolkata Knight Riders,7,5,YS Chahal,Sawai Mansingh Stadium,2020,True
+792,2020,Chennai,2020-04-15,Sunrisers Hyderabad,Rajasthan Royals,Rajasthan Royals,field,Rajasthan Royals,66,9,V Kohli,MA Chidambaram Stadium,2020,True
+793,2020,Kolkata,2020-04-25,Chennai Super Kings,Royal Challengers Bangalore,Chennai Super Kings,bat,Chennai Super Kings,14,2,SL Malinga,Eden Gardens,2020,True
+794,2020,Chennai,2020-04-02,Chennai Super Kings,Punjab Kings,Punjab Kings,bat,Chennai Super Kings,22,6,RG Sharma,MA Chidambaram Stadium,2020,False
+795,2020,Bangalore,2020-04-01,Rajasthan Royals,Chennai Super Kings,Chennai Super Kings,bat,Chennai Super Kings,17,2,V Kohli,M Chinnaswamy Stadium,2020,True
+796,2020,Kolkata,2020-04-09,Mumbai Indians,Sunrisers Hyderabad,Mumbai Indians,field,Sunrisers Hyderabad,9,3,AB de Villiers,Eden Gardens,2020,False
+797,2020,Delhi,2020-04-20,Rajasthan Royals,Punjab Kings,Punjab Kings,field,Punjab Kings,24,4,V Kohli,Arun Jaitley Stadium,2020,True
+798,2020,Mumbai,2020-04-14,Royal Challengers Bangalore,Rajasthan Royals,Royal Challengers Bangalore,field,Rajasthan Royals,0,0,V Kohli,Wankhede Stadium,2020,False
+799,2020,Chennai,2020-04-16,Chennai Super Kings,Sunrisers Hyderabad,Chennai Super Kings,field,Sunrisers Hyderabad,32,1,DJ Bravo,MA Chidambaram Stadium,2020,False
+800,2020,Hyderabad,2020-04-29,Royal Challengers Bangalore,Delhi Capitals,Royal Challengers Bangalore,field,Delhi Capitals,23,6,SL Malinga,Rajiv Gandhi Stadium,2020,False
+801,2020,Jaipur,2020-04-04,Royal Challengers Bangalore,Mumbai Indians,Royal Challengers Bangalore,field,Mumbai Indians,13,4,MS Dhoni,Sawai Mansingh Stadium,2020,False
+802,2020,Chandigarh,2020-04-20,Kolkata Knight Riders,Sunrisers Hyderabad,Kolkata Knight Riders,bat,Sunrisers Hyderabad,78,1,AB de Villiers,PCA Stadium,2020,False
+803,2020,Mumbai,2020-04-20,Mumbai Indians,Royal Challengers Bangalore,Mumbai Indians,bat,Royal Challengers Bangalore,27,0,V Kohli,Wankhede Stadium,2020,False
+804,2020,Mumbai,2020-04-06,Kolkata Knight Riders,Punjab Kings,Kolkata Knight Riders,field,Kolkata Knight Riders,75,4,DJ Bravo,Wankhede Stadium,2020,True
+805,2020,Chennai,2020-04-16,Sunrisers Hyderabad,Mumbai Indians,Mumbai Indians,bat,Mumbai Indians,38,4,SL Malinga,MA Chidambaram Stadium,2020,True
+806,2020,Mumbai,2020-04-07,Sunrisers Hyderabad,Rajasthan Royals,Rajasthan Royals,field,Sunrisers Hyderabad,22,7,AB de Villiers,Wankhede Stadium,2020,False
+807,2020,Hyderabad,2020-04-18,Rajasthan Royals,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,Rajasthan Royals,70,1,MS Dhoni,Rajiv Gandhi Stadium,2020,False
+808,2020,Mumbai,2020-04-13,Delhi Capitals,Royal Challengers Bangalore,Delhi Capitals,bat,Delhi Capitals,57,2,RG Sharma,Wankhede Stadium,2020,True
+809,2020,Hyderabad,2020-04-13,Rajasthan Royals,Kolkata Knight Riders,Rajasthan Royals,field,Kolkata Knight Riders,31,3,RG Sharma,Rajiv Gandhi Stadium,2020,False
+810,2020,Jaipur,2020-04-06,Punjab Kings,Sunrisers Hyderabad,Punjab Kings,bat,Sunrisers Hyderabad,72,4,AB de Villiers,Sawai Mansingh Stadium,2020,False
+811,2020,Kolkata,2020-04-21,Delhi Capitals,Kolkata Knight Riders,Delhi Capitals,bat,Kolkata Knight Riders,55,5,DJ Bravo,Eden Gardens,2020,False
+812,2020,Kolkata,2020-04-24,Rajasthan Royals,Mumbai Indians,Rajasthan Royals,bat,Mumbai Indians,25,7,MS Dhoni,Eden Gardens,2020,False
+813,2020,Chennai,2020-04-25,Sunrisers Hyderabad,Kolkata Knight Riders,Sunrisers Hyderabad,bat,Kolkata Knight Riders,66,1,V Kohli,MA Chidambaram Stadium,2020,False
+814,2020,Mumbai,2020-04-29,Delhi Capitals,Rajasthan Royals,Delhi Capitals,field,Rajasthan Royals,2,6,AB de Villiers,Wankhede Stadium,2020,False
+815,2020,Hyderabad,2020-04-17,Punjab Kings,Rajasthan Royals,Punjab Kings,field,Rajasthan Royals,40,2,DJ Bravo,Rajiv Gandhi Stadium,2020,False
+816,2020,Chandigarh,2020-04-13,Mumbai Indians,Punjab Kings,Punjab Kings,bat,Mumbai Indians,39,5,DJ Bravo,PCA Stadium,2020,False
+817,2020,Jaipur,2020-04-25,Chennai Super Kings,Delhi Capitals,Delhi Capitals,bat,Chennai Super Kings,78,9,DJ Bravo,Sawai Mansingh Stadium,2020,False
+818,2020,Chandigarh,2020-04-01,Kolkata Knight Riders,Rajasthan Royals,Rajasthan Royals,field,Kolkata Knight Riders,9,8,RG Sharma,PCA Stadium,2020,False
+819,2020,Jaipur,2020-04-02,Sunrisers Hyderabad,Delhi Capitals,Delhi Capitals,field,Sunrisers Hyderabad,23,6,AB de Villiers,Sawai Mansingh Stadium,2020,False
+820,2020,Bangalore,2020-04-29,Punjab Kings,Mumbai Indians,Mumbai Indians,bat,Mumbai Indians,0,1,DJ Bravo,M Chinnaswamy Stadium,2020,True
+821,2020,Chandigarh,2020-04-21,Delhi Capitals,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,Royal Challengers Bangalore,12,8,RG Sharma,PCA Stadium,2020,True
+822,2020,Chennai,2020-04-20,Rajasthan Royals,Royal Challengers Bangalore,Rajasthan Royals,bat,Rajasthan Royals,77,9,SK Raina,MA Chidambaram Stadium,2020,True
+823,2021,Mumbai,2021-04-01,Kolkata Knight Riders,Royal Challengers Bangalore,Kolkata Knight Riders,field,Kolkata Knight Riders,32,5,V Kohli,Wankhede Stadium,2021,True
+824,2021,Mumbai,2021-04-16,Punjab Kings,Sunrisers Hyderabad,Punjab Kings,field,Punjab Kings,71,0,SL Malinga,Wankhede Stadium,2021,True
+825,2021,Chandigarh,2021-04-10,Kolkata Knight Riders,Rajasthan Royals,Kolkata Knight Riders,bat,Kolkata Knight Riders,2,0,RG Sharma,PCA Stadium,2021,True
+826,2021,Bangalore,2021-04-29,Rajasthan Royals,Punjab Kings,Rajasthan Royals,field,Punjab Kings,16,0,AB de Villiers,M Chinnaswamy Stadium,2021,False
+827,2021,Delhi,2021-04-14,Rajasthan Royals,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,Sunrisers Hyderabad,41,0,YS Chahal,Arun Jaitley Stadium,2021,True
+828,2021,Chandigarh,2021-04-24,Mumbai Indians,Punjab Kings,Punjab Kings,field,Mumbai Indians,72,5,AB de Villiers,PCA Stadium,2021,False
+829,2021,Chennai,2021-04-29,Delhi Capitals,Chennai Super Kings,Delhi Capitals,bat,Chennai Super Kings,57,8,RG Sharma,MA Chidambaram Stadium,2021,False
+830,2021,Kolkata,2021-04-20,Rajasthan Royals,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,Royal Challengers Bangalore,30,3,AB de Villiers,Eden Gardens,2021,True
+831,2021,Delhi,2021-04-11,Royal Challengers Bangalore,Rajasthan Royals,Royal Challengers Bangalore,field,Rajasthan Royals,26,4,DJ Bravo,Arun Jaitley Stadium,2021,False
+832,2021,Delhi,2021-04-26,Rajasthan Royals,Sunrisers Hyderabad,Rajasthan Royals,field,Rajasthan Royals,21,6,MS Dhoni,Arun Jaitley Stadium,2021,True
+833,2021,Hyderabad,2021-04-21,Chennai Super Kings,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,Sunrisers Hyderabad,60,8,SK Raina,Rajiv Gandhi Stadium,2021,True
+834,2021,Mumbai,2021-04-07,Mumbai Indians,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,Mumbai Indians,66,3,SK Raina,Wankhede Stadium,2021,False
+835,2021,Jaipur,2021-04-02,Royal Challengers Bangalore,Delhi Capitals,Delhi Capitals,field,Royal Challengers Bangalore,49,1,RG Sharma,Sawai Mansingh Stadium,2021,False
+836,2021,Delhi,2021-04-16,Royal Challengers Bangalore,Delhi Capitals,Royal Challengers Bangalore,field,Royal Challengers Bangalore,46,4,RG Sharma,Arun Jaitley Stadium,2021,True
+837,2021,Mumbai,2021-04-12,Delhi Capitals,Sunrisers Hyderabad,Delhi Capitals,bat,Sunrisers Hyderabad,22,5,DJ Bravo,Wankhede Stadium,2021,False
+838,2021,Mumbai,2021-04-07,Mumbai Indians,Chennai Super Kings,Chennai Super Kings,bat,Mumbai Indians,67,6,SK Raina,Wankhede Stadium,2021,False
+839,2021,Mumbai,2021-04-12,Sunrisers Hyderabad,Punjab Kings,Punjab Kings,bat,Sunrisers Hyderabad,31,9,YS Chahal,Wankhede Stadium,2021,False
+840,2021,Jaipur,2021-04-17,Kolkata Knight Riders,Sunrisers Hyderabad,Kolkata Knight Riders,bat,Sunrisers Hyderabad,66,9,SL Malinga,Sawai Mansingh Stadium,2021,False
+841,2021,Mumbai,2021-04-03,Royal Challengers Bangalore,Sunrisers Hyderabad,Royal Challengers Bangalore,bat,Sunrisers Hyderabad,66,4,RG Sharma,Wankhede Stadium,2021,False
+842,2021,Hyderabad,2021-04-18,Kolkata Knight Riders,Chennai Super Kings,Chennai Super Kings,field,Kolkata Knight Riders,32,5,YS Chahal,Rajiv Gandhi Stadium,2021,False
+843,2021,Chennai,2021-04-09,Chennai Super Kings,Royal Challengers Bangalore,Chennai Super Kings,bat,Chennai Super Kings,37,7,RG Sharma,MA Chidambaram Stadium,2021,True
+844,2021,Hyderabad,2021-04-14,Rajasthan Royals,Chennai Super Kings,Rajasthan Royals,field,Rajasthan Royals,56,0,SK Raina,Rajiv Gandhi Stadium,2021,True
+845,2021,Hyderabad,2021-04-16,Punjab Kings,Rajasthan Royals,Punjab Kings,bat,Punjab Kings,30,8,YS Chahal,Rajiv Gandhi Stadium,2021,True
+846,2021,Kolkata,2021-04-18,Kolkata Knight Riders,Rajasthan Royals,Kolkata Knight Riders,bat,Kolkata Knight Riders,51,1,V Kohli,Eden Gardens,2021,True
+847,2021,Kolkata,2021-04-29,Rajasthan Royals,Punjab Kings,Punjab Kings,bat,Punjab Kings,59,6,YS Chahal,Eden Gardens,2021,True
+848,2021,Delhi,2021-04-07,Mumbai Indians,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Royal Challengers Bangalore,68,0,AB de Villiers,Arun Jaitley Stadium,2021,True
+849,2021,Chennai,2021-04-26,Punjab Kings,Kolkata Knight Riders,Punjab Kings,bat,Kolkata Knight Riders,25,0,AB de Villiers,MA Chidambaram Stadium,2021,False
+850,2021,Chennai,2021-04-23,Punjab Kings,Kolkata Knight Riders,Punjab Kings,field,Punjab Kings,61,3,MS Dhoni,MA Chidambaram Stadium,2021,True
+851,2021,Chandigarh,2021-04-24,Delhi Capitals,Sunrisers Hyderabad,Delhi Capitals,field,Delhi Capitals,77,2,MS Dhoni,PCA Stadium,2021,True
+852,2021,Mumbai,2021-04-15,Sunrisers Hyderabad,Royal Challengers Bangalore,Sunrisers Hyderabad,bat,Sunrisers Hyderabad,21,0,YS Chahal,Wankhede Stadium,2021,True
+853,2021,Kolkata,2021-04-14,Rajasthan Royals,Kolkata Knight Riders,Rajasthan Royals,bat,Kolkata Knight Riders,19,9,V Kohli,Eden Gardens,2021,False
+854,2021,Kolkata,2021-04-23,Kolkata Knight Riders,Punjab Kings,Punjab Kings,field,Punjab Kings,50,1,MS Dhoni,Eden Gardens,2021,True
+855,2021,Hyderabad,2021-04-26,Chennai Super Kings,Kolkata Knight Riders,Chennai Super Kings,bat,Kolkata Knight Riders,36,6,V Kohli,Rajiv Gandhi Stadium,2021,False
+856,2021,Kolkata,2021-04-20,Sunrisers Hyderabad,Chennai Super Kings,Chennai Super Kings,field,Chennai Super Kings,55,0,MS Dhoni,Eden Gardens,2021,True
+857,2021,Mumbai,2021-04-16,Chennai Super Kings,Delhi Capitals,Delhi Capitals,bat,Delhi Capitals,18,4,DJ Bravo,Wankhede Stadium,2021,True
+858,2021,Delhi,2021-04-27,Chennai Super Kings,Delhi Capitals,Delhi Capitals,field,Delhi Capitals,32,0,AB de Villiers,Arun Jaitley Stadium,2021,True
+859,2021,Hyderabad,2021-04-29,Punjab Kings,Rajasthan Royals,Rajasthan Royals,bat,Punjab Kings,7,2,MS Dhoni,Rajiv Gandhi Stadium,2021,False
+860,2021,Chennai,2021-04-29,Sunrisers Hyderabad,Punjab Kings,Sunrisers Hyderabad,bat,Sunrisers Hyderabad,56,6,YS Chahal,MA Chidambaram Stadium,2021,True
+861,2021,Mumbai,2021-04-06,Royal Challengers Bangalore,Delhi Capitals,Royal Challengers Bangalore,bat,Delhi Capitals,21,3,SK Raina,Wankhede Stadium,2021,False
+862,2021,Delhi,2021-04-12,Chennai Super Kings,Sunrisers Hyderabad,Chennai Super Kings,field,Sunrisers Hyderabad,40,2,RG Sharma,Arun Jaitley Stadium,2021,False
+863,2021,Jaipur,2021-04-27,Delhi Capitals,Kolkata Knight Riders,Kolkata Knight Riders,field,Delhi Capitals,44,0,YS Chahal,Sawai Mansingh Stadium,2021,False
+864,2021,Delhi,2021-04-29,Royal Challengers Bangalore,Mumbai Indians,Royal Challengers Bangalore,field,Mumbai Indians,22,5,MS Dhoni,Arun Jaitley Stadium,2021,False
+865,2021,Jaipur,2021-04-22,Rajasthan Royals,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Rajasthan Royals,48,8,AB de Villiers,Sawai Mansingh Stadium,2021,False
+866,2021,Mumbai,2021-04-12,Royal Challengers Bangalore,Mumbai Indians,Mumbai Indians,bat,Royal Challengers Bangalore,3,4,SK Raina,Wankhede Stadium,2021,False
+867,2021,Delhi,2021-04-17,Royal Challengers Bangalore,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,Royal Challengers Bangalore,29,8,DJ Bravo,Arun Jaitley Stadium,2021,False
+868,2021,Delhi,2021-04-15,Royal Challengers Bangalore,Rajasthan Royals,Royal Challengers Bangalore,bat,Rajasthan Royals,71,1,YS Chahal,Arun Jaitley Stadium,2021,False
+869,2021,Kolkata,2021-04-03,Sunrisers Hyderabad,Kolkata Knight Riders,Sunrisers Hyderabad,bat,Kolkata Knight Riders,70,3,RG Sharma,Eden Gardens,2021,False
+870,2021,Mumbai,2021-04-29,Sunrisers Hyderabad,Mumbai Indians,Mumbai Indians,field,Mumbai Indians,73,8,SL Malinga,Wankhede Stadium,2021,True
+871,2021,Chennai,2021-04-16,Chennai Super Kings,Sunrisers Hyderabad,Chennai Super Kings,bat,Chennai Super Kings,35,0,AB de Villiers,MA Chidambaram Stadium,2021,True
+872,2021,Jaipur,2021-04-20,Royal Challengers Bangalore,Rajasthan Royals,Rajasthan Royals,field,Rajasthan Royals,46,5,AB de Villiers,Sawai Mansingh Stadium,2021,True
+873,2021,Chennai,2021-04-16,Rajasthan Royals,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Royal Challengers Bangalore,36,6,RG Sharma,MA Chidambaram Stadium,2021,True
+874,2021,Mumbai,2021-04-08,Punjab Kings,Kolkata Knight Riders,Kolkata Knight Riders,field,Punjab Kings,31,5,YS Chahal,Wankhede Stadium,2021,False
+875,2021,Hyderabad,2021-04-04,Rajasthan Royals,Royal Challengers Bangalore,Rajasthan Royals,field,Royal Challengers Bangalore,74,7,V Kohli,Rajiv Gandhi Stadium,2021,False
+876,2021,Hyderabad,2021-04-24,Kolkata Knight Riders,Royal Challengers Bangalore,Kolkata Knight Riders,field,Royal Challengers Bangalore,43,4,YS Chahal,Rajiv Gandhi Stadium,2021,False
+877,2021,Chennai,2021-04-10,Sunrisers Hyderabad,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Sunrisers Hyderabad,64,3,V Kohli,MA Chidambaram Stadium,2021,False
+878,2021,Hyderabad,2021-04-25,Sunrisers Hyderabad,Delhi Capitals,Delhi Capitals,bat,Delhi Capitals,60,1,DJ Bravo,Rajiv Gandhi Stadium,2021,True
+879,2021,Chandigarh,2021-04-22,Punjab Kings,Sunrisers Hyderabad,Punjab Kings,bat,Sunrisers Hyderabad,54,2,V Kohli,PCA Stadium,2021,False
+880,2021,Kolkata,2021-04-23,Royal Challengers Bangalore,Kolkata Knight Riders,Kolkata Knight Riders,bat,Kolkata Knight Riders,73,2,SK Raina,Eden Gardens,2021,True
+881,2021,Mumbai,2021-04-12,Royal Challengers Bangalore,Punjab Kings,Punjab Kings,field,Punjab Kings,59,7,SL Malinga,Wankhede Stadium,2021,True
+882,2022,Bangalore,2022-04-01,Chennai Super Kings,Punjab Kings,Chennai Super Kings,bat,Chennai Super Kings,3,9,RG Sharma,M Chinnaswamy Stadium,2022,True
+883,2022,Jaipur,2022-04-01,Sunrisers Hyderabad,Delhi Capitals,Sunrisers Hyderabad,bat,Delhi Capitals,15,7,SK Raina,Sawai Mansingh Stadium,2022,False
+884,2022,Chennai,2022-04-12,Rajasthan Royals,Kolkata Knight Riders,Kolkata Knight Riders,field,Kolkata Knight Riders,26,2,MS Dhoni,MA Chidambaram Stadium,2022,True
+885,2022,Delhi,2022-04-27,Delhi Capitals,Sunrisers Hyderabad,Delhi Capitals,field,Delhi Capitals,1,0,SL Malinga,Arun Jaitley Stadium,2022,True
+886,2022,Delhi,2022-04-03,Sunrisers Hyderabad,Royal Challengers Bangalore,Sunrisers Hyderabad,field,Royal Challengers Bangalore,75,2,RG Sharma,Arun Jaitley Stadium,2022,False
+887,2022,Delhi,2022-04-15,Kolkata Knight Riders,Punjab Kings,Punjab Kings,field,Punjab Kings,0,2,SK Raina,Arun Jaitley Stadium,2022,True
+888,2022,Chennai,2022-04-24,Delhi Capitals,Royal Challengers Bangalore,Delhi Capitals,bat,Delhi Capitals,76,2,DJ Bravo,MA Chidambaram Stadium,2022,True
+889,2022,Bangalore,2022-04-08,Sunrisers Hyderabad,Kolkata Knight Riders,Sunrisers Hyderabad,bat,Sunrisers Hyderabad,36,1,MS Dhoni,M Chinnaswamy Stadium,2022,True
+890,2022,Chennai,2022-04-29,Chennai Super Kings,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,Sunrisers Hyderabad,55,8,DJ Bravo,MA Chidambaram Stadium,2022,True
+891,2022,Chandigarh,2022-04-11,Rajasthan Royals,Mumbai Indians,Rajasthan Royals,field,Mumbai Indians,6,8,YS Chahal,PCA Stadium,2022,False
+892,2022,Hyderabad,2022-04-26,Rajasthan Royals,Punjab Kings,Rajasthan Royals,field,Punjab Kings,10,9,V Kohli,Rajiv Gandhi Stadium,2022,False
+893,2022,Jaipur,2022-04-05,Mumbai Indians,Rajasthan Royals,Mumbai Indians,bat,Rajasthan Royals,61,0,V Kohli,Sawai Mansingh Stadium,2022,False
+894,2022,Hyderabad,2022-04-09,Sunrisers Hyderabad,Delhi Capitals,Delhi Capitals,bat,Sunrisers Hyderabad,75,4,AB de Villiers,Rajiv Gandhi Stadium,2022,False
+895,2022,Mumbai,2022-04-19,Rajasthan Royals,Sunrisers Hyderabad,Rajasthan Royals,bat,Sunrisers Hyderabad,79,8,SL Malinga,Wankhede Stadium,2022,False
+896,2022,Chandigarh,2022-04-09,Chennai Super Kings,Mumbai Indians,Chennai Super Kings,bat,Chennai Super Kings,28,9,SL Malinga,PCA Stadium,2022,True
+897,2022,Hyderabad,2022-04-20,Sunrisers Hyderabad,Rajasthan Royals,Rajasthan Royals,bat,Rajasthan Royals,50,0,AB de Villiers,Rajiv Gandhi Stadium,2022,True
+898,2022,Bangalore,2022-04-05,Royal Challengers Bangalore,Sunrisers Hyderabad,Royal Challengers Bangalore,field,Sunrisers Hyderabad,78,5,V Kohli,M Chinnaswamy Stadium,2022,False
+899,2022,Chandigarh,2022-04-10,Punjab Kings,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Punjab Kings,53,8,V Kohli,PCA Stadium,2022,False
+900,2022,Kolkata,2022-04-29,Delhi Capitals,Kolkata Knight Riders,Kolkata Knight Riders,field,Delhi Capitals,1,3,RG Sharma,Eden Gardens,2022,False
+901,2022,Jaipur,2022-04-11,Mumbai Indians,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,Royal Challengers Bangalore,61,6,AB de Villiers,Sawai Mansingh Stadium,2022,True
+902,2022,Delhi,2022-04-26,Chennai Super Kings,Kolkata Knight Riders,Chennai Super Kings,field,Kolkata Knight Riders,25,4,RG Sharma,Arun Jaitley Stadium,2022,False
+903,2022,Mumbai,2022-04-09,Royal Challengers Bangalore,Mumbai Indians,Royal Challengers Bangalore,bat,Royal Challengers Bangalore,40,9,SK Raina,Wankhede Stadium,2022,True
+904,2022,Chandigarh,2022-04-10,Chennai Super Kings,Mumbai Indians,Mumbai Indians,field,Mumbai Indians,12,2,SK Raina,PCA Stadium,2022,True
+905,2022,Chennai,2022-04-03,Punjab Kings,Chennai Super Kings,Chennai Super Kings,bat,Chennai Super Kings,79,2,AB de Villiers,MA Chidambaram Stadium,2022,True
+906,2022,Mumbai,2022-04-26,Delhi Capitals,Kolkata Knight Riders,Kolkata Knight Riders,bat,Delhi Capitals,22,7,AB de Villiers,Wankhede Stadium,2022,False
+907,2022,Bangalore,2022-04-17,Sunrisers Hyderabad,Mumbai Indians,Mumbai Indians,bat,Mumbai Indians,12,3,RG Sharma,M Chinnaswamy Stadium,2022,True
+908,2022,Chandigarh,2022-04-20,Kolkata Knight Riders,Delhi Capitals,Delhi Capitals,bat,Kolkata Knight Riders,73,8,AB de Villiers,PCA Stadium,2022,False
+909,2022,Kolkata,2022-04-12,Rajasthan Royals,Punjab Kings,Punjab Kings,bat,Punjab Kings,62,4,DJ Bravo,Eden Gardens,2022,True
+910,2022,Chennai,2022-04-26,Delhi Capitals,Mumbai Indians,Delhi Capitals,field,Mumbai Indians,14,2,AB de Villiers,MA Chidambaram Stadium,2022,False
+911,2022,Mumbai,2022-04-12,Royal Challengers Bangalore,Chennai Super Kings,Royal Challengers Bangalore,bat,Royal Challengers Bangalore,62,0,RG Sharma,Wankhede Stadium,2022,True
+912,2022,Hyderabad,2022-04-15,Rajasthan Royals,Punjab Kings,Punjab Kings,field,Punjab Kings,20,4,YS Chahal,Rajiv Gandhi Stadium,2022,True
+913,2022,Kolkata,2022-04-02,Sunrisers Hyderabad,Rajasthan Royals,Rajasthan Royals,bat,Rajasthan Royals,32,9,MS Dhoni,Eden Gardens,2022,True
+914,2022,Mumbai,2022-04-23,Sunrisers Hyderabad,Royal Challengers Bangalore,Sunrisers Hyderabad,field,Sunrisers Hyderabad,16,8,MS Dhoni,Wankhede Stadium,2022,True
+915,2022,Bangalore,2022-04-22,Chennai Super Kings,Sunrisers Hyderabad,Sunrisers Hyderabad,field,Sunrisers Hyderabad,21,3,DJ Bravo,M Chinnaswamy Stadium,2022,True
+916,2022,Bangalore,2022-04-01,Rajasthan Royals,Punjab Kings,Punjab Kings,field,Rajasthan Royals,51,9,MS Dhoni,M Chinnaswamy Stadium,2022,False
+917,2022,Bangalore,2022-04-02,Rajasthan Royals,Chennai Super Kings,Rajasthan Royals,bat,Chennai Super Kings,49,9,YS Chahal,M Chinnaswamy Stadium,2022,False
+918,2022,Mumbai,2022-04-28,Delhi Capitals,Rajasthan Royals,Delhi Capitals,field,Delhi Capitals,18,5,V Kohli,Wankhede Stadium,2022,True
+919,2022,Chandigarh,2022-04-13,Rajasthan Royals,Mumbai Indians,Mumbai Indians,bat,Rajasthan Royals,60,3,RG Sharma,PCA Stadium,2022,False
+920,2022,Hyderabad,2022-04-05,Kolkata Knight Riders,Sunrisers Hyderabad,Kolkata Knight Riders,field,Sunrisers Hyderabad,58,3,SK Raina,Rajiv Gandhi Stadium,2022,False
+921,2022,Chennai,2022-04-06,Rajasthan Royals,Punjab Kings,Punjab Kings,bat,Rajasthan Royals,61,0,SK Raina,MA Chidambaram Stadium,2022,False
+922,2022,Delhi,2022-04-04,Punjab Kings,Mumbai Indians,Punjab Kings,bat,Mumbai Indians,47,7,RG Sharma,Arun Jaitley Stadium,2022,False
+923,2022,Delhi,2022-04-19,Rajasthan Royals,Mumbai Indians,Mumbai Indians,field,Rajasthan Royals,40,0,SL Malinga,Arun Jaitley Stadium,2022,False
+924,2022,Bangalore,2022-04-18,Royal Challengers Bangalore,Mumbai Indians,Royal Challengers Bangalore,bat,Mumbai Indians,25,7,RG Sharma,M Chinnaswamy Stadium,2022,False
+925,2022,Delhi,2022-04-24,Kolkata Knight Riders,Sunrisers Hyderabad,Kolkata Knight Riders,bat,Kolkata Knight Riders,24,6,YS Chahal,Arun Jaitley Stadium,2022,True
+926,2022,Jaipur,2022-04-17,Royal Challengers Bangalore,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,Sunrisers Hyderabad,60,9,AB de Villiers,Sawai Mansingh Stadium,2022,True
+927,2022,Hyderabad,2022-04-16,Kolkata Knight Riders,Sunrisers Hyderabad,Sunrisers Hyderabad,field,Kolkata Knight Riders,71,7,SK Raina,Rajiv Gandhi Stadium,2022,False
+928,2022,Delhi,2022-04-26,Royal Challengers Bangalore,Chennai Super Kings,Royal Challengers Bangalore,bat,Chennai Super Kings,63,0,SL Malinga,Arun Jaitley Stadium,2022,False
+929,2022,Chandigarh,2022-04-20,Sunrisers Hyderabad,Delhi Capitals,Delhi Capitals,field,Sunrisers Hyderabad,25,2,MS Dhoni,PCA Stadium,2022,False
+930,2022,Delhi,2022-04-03,Kolkata Knight Riders,Punjab Kings,Punjab Kings,field,Kolkata Knight Riders,14,0,MS Dhoni,Arun Jaitley Stadium,2022,False
+931,2022,Jaipur,2022-04-24,Rajasthan Royals,Sunrisers Hyderabad,Rajasthan Royals,field,Sunrisers Hyderabad,20,6,V Kohli,Sawai Mansingh Stadium,2022,False
+932,2022,Chennai,2022-04-03,Royal Challengers Bangalore,Mumbai Indians,Mumbai Indians,field,Mumbai Indians,55,7,MS Dhoni,MA Chidambaram Stadium,2022,True
+933,2022,Kolkata,2022-04-20,Chennai Super Kings,Royal Challengers Bangalore,Chennai Super Kings,bat,Chennai Super Kings,27,1,MS Dhoni,Eden Gardens,2022,True
+934,2022,Chandigarh,2022-04-21,Kolkata Knight Riders,Delhi Capitals,Kolkata Knight Riders,bat,Delhi Capitals,55,9,AB de Villiers,PCA Stadium,2022,False
+935,2022,Chandigarh,2022-04-09,Sunrisers Hyderabad,Mumbai Indians,Mumbai Indians,field,Sunrisers Hyderabad,70,3,DJ Bravo,PCA Stadium,2022,False
+936,2022,Kolkata,2022-04-24,Royal Challengers Bangalore,Rajasthan Royals,Rajasthan Royals,field,Rajasthan Royals,16,8,SK Raina,Eden Gardens,2022,True
+937,2022,Kolkata,2022-04-29,Rajasthan Royals,Sunrisers Hyderabad,Sunrisers Hyderabad,field,Rajasthan Royals,75,9,MS Dhoni,Eden Gardens,2022,False
+938,2022,Delhi,2022-04-29,Mumbai Indians,Kolkata Knight Riders,Kolkata Knight Riders,field,Mumbai Indians,11,9,RG Sharma,Arun Jaitley Stadium,2022,False
+939,2022,Chandigarh,2022-04-22,Punjab Kings,Kolkata Knight Riders,Kolkata Knight Riders,bat,Kolkata Knight Riders,46,4,AB de Villiers,PCA Stadium,2022,True
+940,2022,Kolkata,2022-04-18,Chennai Super Kings,Punjab Kings,Chennai Super Kings,bat,Punjab Kings,25,9,MS Dhoni,Eden Gardens,2022,False
+941,2022,Kolkata,2022-04-20,Rajasthan Royals,Sunrisers Hyderabad,Sunrisers Hyderabad,field,Rajasthan Royals,23,7,V Kohli,Eden Gardens,2022,False
+942,2022,Bangalore,2022-04-08,Royal Challengers Bangalore,Chennai Super Kings,Chennai Super Kings,field,Royal Challengers Bangalore,61,5,SK Raina,M Chinnaswamy Stadium,2022,False
+943,2022,Kolkata,2022-04-17,Royal Challengers Bangalore,Kolkata Knight Riders,Kolkata Knight Riders,field,Kolkata Knight Riders,56,9,RG Sharma,Eden Gardens,2022,True
+944,2022,Chandigarh,2022-04-15,Mumbai Indians,Chennai Super Kings,Mumbai Indians,bat,Mumbai Indians,5,7,SL Malinga,PCA Stadium,2022,True
+945,2022,Chandigarh,2022-04-06,Sunrisers Hyderabad,Punjab Kings,Punjab Kings,bat,Punjab Kings,18,8,SK Raina,PCA Stadium,2022,True
+946,2022,Delhi,2022-04-21,Rajasthan Royals,Chennai Super Kings,Chennai Super Kings,field,Chennai Super Kings,3,1,AB de Villiers,Arun Jaitley Stadium,2022,True
+947,2022,Bangalore,2022-04-25,Delhi Capitals,Punjab Kings,Delhi Capitals,bat,Delhi Capitals,78,1,RG Sharma,M Chinnaswamy Stadium,2022,True
+948,2022,Kolkata,2022-04-18,Mumbai Indians,Delhi Capitals,Mumbai Indians,bat,Delhi Capitals,76,7,RG Sharma,Eden Gardens,2022,False
+949,2022,Jaipur,2022-04-13,Delhi Capitals,Kolkata Knight Riders,Kolkata Knight Riders,bat,Kolkata Knight Riders,5,7,RG Sharma,Sawai Mansingh Stadium,2022,True
+950,2022,Delhi,2022-04-24,Delhi Capitals,Chennai Super Kings,Chennai Super Kings,field,Delhi Capitals,47,4,SK Raina,Arun Jaitley Stadium,2022,False
